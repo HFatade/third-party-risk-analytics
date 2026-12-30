@@ -1,0 +1,2401 @@
+month,vendor_id,category,tier,overdue,soc2_expired,sla_breach,open_findings
+2026-01,V001,Facilities,Low,0,0,1,0
+2026-02,V001,Facilities,Low,0,0,0,0
+2026-03,V001,Facilities,Low,0,0,0,0
+2026-04,V001,Facilities,Low,0,0,0,0
+2026-05,V001,Facilities,Low,0,0,0,0
+2026-06,V001,Facilities,Low,0,0,0,0
+2026-07,V001,Facilities,Low,0,0,0,0
+2026-08,V001,Facilities,Low,0,0,0,0
+2026-09,V001,Facilities,Low,1,0,0,0
+2026-10,V001,Facilities,Low,1,0,0,0
+2026-11,V001,Facilities,Low,1,0,0,0
+2026-12,V001,Facilities,Low,1,0,0,0
+2026-01,V002,Cloud Hosting,Critical,0,0,0,0
+2026-02,V002,Cloud Hosting,Critical,0,0,0,0
+2026-03,V002,Cloud Hosting,Critical,0,0,0,0
+2026-04,V002,Cloud Hosting,Critical,0,0,0,0
+2026-05,V002,Cloud Hosting,Critical,1,0,0,0
+2026-06,V002,Cloud Hosting,Critical,0,0,0,0
+2026-07,V002,Cloud Hosting,Critical,0,0,0,0
+2026-08,V002,Cloud Hosting,Critical,0,0,0,0
+2026-09,V002,Cloud Hosting,Critical,0,0,1,0
+2026-10,V002,Cloud Hosting,Critical,0,0,0,0
+2026-11,V002,Cloud Hosting,Critical,0,0,0,0
+2026-12,V002,Cloud Hosting,Critical,0,0,1,0
+2026-01,V003,Payroll,High,0,0,0,0
+2026-02,V003,Payroll,High,0,0,0,0
+2026-03,V003,Payroll,High,0,0,0,0
+2026-04,V003,Payroll,High,0,0,0,0
+2026-05,V003,Payroll,High,0,0,0,0
+2026-06,V003,Payroll,High,0,0,0,0
+2026-07,V003,Payroll,High,0,0,0,0
+2026-08,V003,Payroll,High,0,0,0,0
+2026-09,V003,Payroll,High,0,0,0,0
+2026-10,V003,Payroll,High,0,0,0,0
+2026-11,V003,Payroll,High,0,0,0,0
+2026-12,V003,Payroll,High,0,0,0,0
+2026-01,V004,Facilities,High,0,0,0,0
+2026-02,V004,Facilities,High,0,0,0,0
+2026-03,V004,Facilities,High,0,0,0,0
+2026-04,V004,Facilities,High,0,0,0,0
+2026-05,V004,Facilities,High,0,0,0,0
+2026-06,V004,Facilities,High,0,0,0,0
+2026-07,V004,Facilities,High,0,0,0,0
+2026-08,V004,Facilities,High,0,0,0,0
+2026-09,V004,Facilities,High,0,0,0,1
+2026-10,V004,Facilities,High,0,0,0,0
+2026-11,V004,Facilities,High,0,0,0,0
+2026-12,V004,Facilities,High,0,0,0,0
+2026-01,V005,Cloud Hosting,High,0,0,1,0
+2026-02,V005,Cloud Hosting,High,0,0,0,0
+2026-03,V005,Cloud Hosting,High,0,0,0,0
+2026-04,V005,Cloud Hosting,High,0,0,0,0
+2026-05,V005,Cloud Hosting,High,0,0,0,0
+2026-06,V005,Cloud Hosting,High,0,0,0,0
+2026-07,V005,Cloud Hosting,High,0,0,0,0
+2026-08,V005,Cloud Hosting,High,0,0,1,0
+2026-09,V005,Cloud Hosting,High,0,0,0,0
+2026-10,V005,Cloud Hosting,High,0,0,1,0
+2026-11,V005,Cloud Hosting,High,0,0,0,0
+2026-12,V005,Cloud Hosting,High,0,0,0,0
+2026-01,V006,Payments,Low,0,0,0,0
+2026-02,V006,Payments,Low,0,0,0,0
+2026-03,V006,Payments,Low,0,0,0,0
+2026-04,V006,Payments,Low,0,0,0,0
+2026-05,V006,Payments,Low,0,0,0,0
+2026-06,V006,Payments,Low,0,0,0,0
+2026-07,V006,Payments,Low,0,0,0,0
+2026-08,V006,Payments,Low,0,0,0,0
+2026-09,V006,Payments,Low,0,0,1,0
+2026-10,V006,Payments,Low,1,0,0,0
+2026-11,V006,Payments,Low,1,0,0,0
+2026-12,V006,Payments,Low,0,0,0,0
+2026-01,V007,IT Services,High,0,0,0,0
+2026-02,V007,IT Services,High,0,0,0,0
+2026-03,V007,IT Services,High,0,0,0,0
+2026-04,V007,IT Services,High,0,0,0,0
+2026-05,V007,IT Services,High,0,0,0,0
+2026-06,V007,IT Services,High,0,0,1,0
+2026-07,V007,IT Services,High,0,0,0,1
+2026-08,V007,IT Services,High,0,0,0,1
+2026-09,V007,IT Services,High,0,0,0,1
+2026-10,V007,IT Services,High,0,0,0,1
+2026-11,V007,IT Services,High,0,0,0,1
+2026-12,V007,IT Services,High,0,0,0,1
+2026-01,V008,Marketing,Moderate,0,0,0,0
+2026-02,V008,Marketing,Moderate,0,0,0,0
+2026-03,V008,Marketing,Moderate,0,0,0,0
+2026-04,V008,Marketing,Moderate,0,0,0,0
+2026-05,V008,Marketing,Moderate,0,0,0,0
+2026-06,V008,Marketing,Moderate,0,0,0,0
+2026-07,V008,Marketing,Moderate,0,0,0,0
+2026-08,V008,Marketing,Moderate,0,0,0,0
+2026-09,V008,Marketing,Moderate,0,0,0,0
+2026-10,V008,Marketing,Moderate,0,0,0,0
+2026-11,V008,Marketing,Moderate,0,0,0,0
+2026-12,V008,Marketing,Moderate,0,1,0,0
+2026-01,V009,Facilities,Moderate,0,0,0,0
+2026-02,V009,Facilities,Moderate,0,0,0,1
+2026-03,V009,Facilities,Moderate,0,0,0,1
+2026-04,V009,Facilities,Moderate,0,0,0,1
+2026-05,V009,Facilities,Moderate,0,0,0,1
+2026-06,V009,Facilities,Moderate,0,0,0,1
+2026-07,V009,Facilities,Moderate,0,0,0,1
+2026-08,V009,Facilities,Moderate,0,0,0,1
+2026-09,V009,Facilities,Moderate,0,0,0,1
+2026-10,V009,Facilities,Moderate,1,0,0,1
+2026-11,V009,Facilities,Moderate,0,0,0,1
+2026-12,V009,Facilities,Moderate,0,0,0,1
+2026-01,V010,Cloud Hosting,High,0,0,0,0
+2026-02,V010,Cloud Hosting,High,0,0,0,0
+2026-03,V010,Cloud Hosting,High,0,0,0,0
+2026-04,V010,Cloud Hosting,High,0,0,0,0
+2026-05,V010,Cloud Hosting,High,0,0,0,0
+2026-06,V010,Cloud Hosting,High,0,0,0,0
+2026-07,V010,Cloud Hosting,High,0,0,0,0
+2026-08,V010,Cloud Hosting,High,0,0,0,0
+2026-09,V010,Cloud Hosting,High,0,0,0,0
+2026-10,V010,Cloud Hosting,High,0,0,0,0
+2026-11,V010,Cloud Hosting,High,0,0,0,0
+2026-12,V010,Cloud Hosting,High,0,0,0,0
+2026-01,V011,Payroll,Moderate,0,0,0,0
+2026-02,V011,Payroll,Moderate,0,0,0,0
+2026-03,V011,Payroll,Moderate,0,0,0,0
+2026-04,V011,Payroll,Moderate,0,0,0,0
+2026-05,V011,Payroll,Moderate,0,0,0,0
+2026-06,V011,Payroll,Moderate,0,0,0,0
+2026-07,V011,Payroll,Moderate,0,1,0,0
+2026-08,V011,Payroll,Moderate,0,1,0,0
+2026-09,V011,Payroll,Moderate,0,0,0,0
+2026-10,V011,Payroll,Moderate,0,0,0,0
+2026-11,V011,Payroll,Moderate,0,0,0,0
+2026-12,V011,Payroll,Moderate,0,0,0,0
+2026-01,V012,Marketing,High,0,0,1,0
+2026-02,V012,Marketing,High,0,0,0,0
+2026-03,V012,Marketing,High,0,0,0,0
+2026-04,V012,Marketing,High,0,0,1,0
+2026-05,V012,Marketing,High,0,0,0,0
+2026-06,V012,Marketing,High,0,0,0,0
+2026-07,V012,Marketing,High,0,0,1,0
+2026-08,V012,Marketing,High,0,0,0,0
+2026-09,V012,Marketing,High,0,0,0,0
+2026-10,V012,Marketing,High,0,0,0,0
+2026-11,V012,Marketing,High,0,0,0,0
+2026-12,V012,Marketing,High,0,0,0,0
+2026-01,V013,Cloud Hosting,High,0,0,0,0
+2026-02,V013,Cloud Hosting,High,0,0,0,0
+2026-03,V013,Cloud Hosting,High,0,0,0,0
+2026-04,V013,Cloud Hosting,High,0,0,0,0
+2026-05,V013,Cloud Hosting,High,0,0,0,0
+2026-06,V013,Cloud Hosting,High,0,0,0,0
+2026-07,V013,Cloud Hosting,High,0,0,0,0
+2026-08,V013,Cloud Hosting,High,0,0,0,0
+2026-09,V013,Cloud Hosting,High,0,1,0,0
+2026-10,V013,Cloud Hosting,High,0,0,0,0
+2026-11,V013,Cloud Hosting,High,0,0,0,0
+2026-12,V013,Cloud Hosting,High,0,0,0,0
+2026-01,V014,IT Services,Moderate,0,0,0,0
+2026-02,V014,IT Services,Moderate,0,0,0,0
+2026-03,V014,IT Services,Moderate,0,0,0,0
+2026-04,V014,IT Services,Moderate,0,0,0,0
+2026-05,V014,IT Services,Moderate,0,0,0,0
+2026-06,V014,IT Services,Moderate,0,1,0,0
+2026-07,V014,IT Services,Moderate,0,1,0,0
+2026-08,V014,IT Services,Moderate,0,0,0,0
+2026-09,V014,IT Services,Moderate,0,0,0,0
+2026-10,V014,IT Services,Moderate,0,0,0,0
+2026-11,V014,IT Services,Moderate,0,0,0,0
+2026-12,V014,IT Services,Moderate,0,0,1,0
+2026-01,V015,Payroll,High,0,0,0,0
+2026-02,V015,Payroll,High,0,0,0,0
+2026-03,V015,Payroll,High,0,0,0,0
+2026-04,V015,Payroll,High,0,0,0,0
+2026-05,V015,Payroll,High,0,0,0,0
+2026-06,V015,Payroll,High,0,0,1,0
+2026-07,V015,Payroll,High,0,0,0,0
+2026-08,V015,Payroll,High,0,0,0,0
+2026-09,V015,Payroll,High,0,0,0,0
+2026-10,V015,Payroll,High,0,0,0,0
+2026-11,V015,Payroll,High,0,0,0,0
+2026-12,V015,Payroll,High,0,0,0,0
+2026-01,V016,Marketing,Low,0,0,0,0
+2026-02,V016,Marketing,Low,0,0,0,0
+2026-03,V016,Marketing,Low,0,0,0,0
+2026-04,V016,Marketing,Low,0,0,0,0
+2026-05,V016,Marketing,Low,0,0,0,0
+2026-06,V016,Marketing,Low,0,0,0,0
+2026-07,V016,Marketing,Low,0,0,0,0
+2026-08,V016,Marketing,Low,0,0,0,0
+2026-09,V016,Marketing,Low,0,0,0,0
+2026-10,V016,Marketing,Low,0,0,0,0
+2026-11,V016,Marketing,Low,0,0,0,0
+2026-12,V016,Marketing,Low,0,0,0,0
+2026-01,V017,Cloud Hosting,Moderate,0,0,0,0
+2026-02,V017,Cloud Hosting,Moderate,0,0,0,0
+2026-03,V017,Cloud Hosting,Moderate,0,0,0,1
+2026-04,V017,Cloud Hosting,Moderate,0,0,0,1
+2026-05,V017,Cloud Hosting,Moderate,0,0,0,1
+2026-06,V017,Cloud Hosting,Moderate,0,0,1,1
+2026-07,V017,Cloud Hosting,Moderate,0,0,0,1
+2026-08,V017,Cloud Hosting,Moderate,0,0,1,1
+2026-09,V017,Cloud Hosting,Moderate,0,0,0,1
+2026-10,V017,Cloud Hosting,Moderate,0,0,0,1
+2026-11,V017,Cloud Hosting,Moderate,0,0,0,1
+2026-12,V017,Cloud Hosting,Moderate,0,0,0,1
+2026-01,V018,IT Services,Critical,0,0,1,0
+2026-02,V018,IT Services,Critical,0,0,0,0
+2026-03,V018,IT Services,Critical,0,0,0,1
+2026-04,V018,IT Services,Critical,0,0,0,1
+2026-05,V018,IT Services,Critical,0,0,0,1
+2026-06,V018,IT Services,Critical,0,0,0,1
+2026-07,V018,IT Services,Critical,0,0,0,1
+2026-08,V018,IT Services,Critical,0,0,0,1
+2026-09,V018,IT Services,Critical,0,0,0,1
+2026-10,V018,IT Services,Critical,0,0,0,0
+2026-11,V018,IT Services,Critical,0,0,1,0
+2026-12,V018,IT Services,Critical,0,0,0,0
+2026-01,V019,Cloud Hosting,Moderate,0,0,0,0
+2026-02,V019,Cloud Hosting,Moderate,0,0,0,0
+2026-03,V019,Cloud Hosting,Moderate,0,0,0,0
+2026-04,V019,Cloud Hosting,Moderate,0,0,0,0
+2026-05,V019,Cloud Hosting,Moderate,0,0,0,0
+2026-06,V019,Cloud Hosting,Moderate,0,0,0,0
+2026-07,V019,Cloud Hosting,Moderate,0,0,0,0
+2026-08,V019,Cloud Hosting,Moderate,0,0,0,0
+2026-09,V019,Cloud Hosting,Moderate,0,0,0,0
+2026-10,V019,Cloud Hosting,Moderate,0,0,0,0
+2026-11,V019,Cloud Hosting,Moderate,0,0,0,0
+2026-12,V019,Cloud Hosting,Moderate,0,0,0,1
+2026-01,V020,Marketing,Moderate,0,0,0,0
+2026-02,V020,Marketing,Moderate,0,0,0,0
+2026-03,V020,Marketing,Moderate,0,0,0,0
+2026-04,V020,Marketing,Moderate,0,0,0,0
+2026-05,V020,Marketing,Moderate,0,0,0,0
+2026-06,V020,Marketing,Moderate,0,0,0,0
+2026-07,V020,Marketing,Moderate,0,0,0,0
+2026-08,V020,Marketing,Moderate,0,0,0,0
+2026-09,V020,Marketing,Moderate,0,0,0,0
+2026-10,V020,Marketing,Moderate,0,0,0,0
+2026-11,V020,Marketing,Moderate,0,0,0,0
+2026-12,V020,Marketing,Moderate,0,0,0,0
+2026-01,V021,Facilities,Critical,0,0,1,0
+2026-02,V021,Facilities,Critical,0,0,0,0
+2026-03,V021,Facilities,Critical,0,0,0,0
+2026-04,V021,Facilities,Critical,0,0,1,0
+2026-05,V021,Facilities,Critical,0,0,0,0
+2026-06,V021,Facilities,Critical,0,0,0,0
+2026-07,V021,Facilities,Critical,0,0,0,0
+2026-08,V021,Facilities,Critical,0,0,0,0
+2026-09,V021,Facilities,Critical,0,0,0,0
+2026-10,V021,Facilities,Critical,0,0,0,0
+2026-11,V021,Facilities,Critical,0,0,0,0
+2026-12,V021,Facilities,Critical,0,0,0,0
+2026-01,V022,Payroll,High,0,0,0,0
+2026-02,V022,Payroll,High,0,0,0,0
+2026-03,V022,Payroll,High,0,0,0,0
+2026-04,V022,Payroll,High,0,0,0,0
+2026-05,V022,Payroll,High,0,0,0,0
+2026-06,V022,Payroll,High,1,0,0,0
+2026-07,V022,Payroll,High,1,0,0,0
+2026-08,V022,Payroll,High,1,0,0,0
+2026-09,V022,Payroll,High,0,0,0,0
+2026-10,V022,Payroll,High,0,0,0,0
+2026-11,V022,Payroll,High,0,0,0,0
+2026-12,V022,Payroll,High,0,0,0,0
+2026-01,V023,Cloud Hosting,Moderate,0,0,0,0
+2026-02,V023,Cloud Hosting,Moderate,0,0,0,0
+2026-03,V023,Cloud Hosting,Moderate,0,0,0,0
+2026-04,V023,Cloud Hosting,Moderate,0,0,0,0
+2026-05,V023,Cloud Hosting,Moderate,0,0,1,0
+2026-06,V023,Cloud Hosting,Moderate,0,0,0,0
+2026-07,V023,Cloud Hosting,Moderate,0,0,0,0
+2026-08,V023,Cloud Hosting,Moderate,0,0,0,0
+2026-09,V023,Cloud Hosting,Moderate,0,0,0,0
+2026-10,V023,Cloud Hosting,Moderate,0,0,0,0
+2026-11,V023,Cloud Hosting,Moderate,1,0,0,0
+2026-12,V023,Cloud Hosting,Moderate,1,0,0,0
+2026-01,V024,Cloud Hosting,Moderate,1,0,0,0
+2026-02,V024,Cloud Hosting,Moderate,0,0,0,0
+2026-03,V024,Cloud Hosting,Moderate,0,0,0,0
+2026-04,V024,Cloud Hosting,Moderate,0,0,0,0
+2026-05,V024,Cloud Hosting,Moderate,0,0,0,0
+2026-06,V024,Cloud Hosting,Moderate,0,0,0,0
+2026-07,V024,Cloud Hosting,Moderate,0,0,1,0
+2026-08,V024,Cloud Hosting,Moderate,0,0,0,0
+2026-09,V024,Cloud Hosting,Moderate,0,0,0,0
+2026-10,V024,Cloud Hosting,Moderate,0,0,0,0
+2026-11,V024,Cloud Hosting,Moderate,0,0,0,0
+2026-12,V024,Cloud Hosting,Moderate,0,0,0,0
+2026-01,V025,Marketing,High,0,0,0,0
+2026-02,V025,Marketing,High,0,1,0,0
+2026-03,V025,Marketing,High,0,1,0,0
+2026-04,V025,Marketing,High,0,0,0,0
+2026-05,V025,Marketing,High,0,0,0,0
+2026-06,V025,Marketing,High,0,0,0,0
+2026-07,V025,Marketing,High,0,0,0,0
+2026-08,V025,Marketing,High,1,0,0,0
+2026-09,V025,Marketing,High,0,0,0,0
+2026-10,V025,Marketing,High,0,0,0,0
+2026-11,V025,Marketing,High,0,0,0,0
+2026-12,V025,Marketing,High,0,0,0,0
+2026-01,V026,IT Services,Moderate,0,0,0,0
+2026-02,V026,IT Services,Moderate,0,0,0,0
+2026-03,V026,IT Services,Moderate,0,0,0,0
+2026-04,V026,IT Services,Moderate,0,0,0,0
+2026-05,V026,IT Services,Moderate,0,0,0,0
+2026-06,V026,IT Services,Moderate,0,0,0,0
+2026-07,V026,IT Services,Moderate,0,0,0,0
+2026-08,V026,IT Services,Moderate,0,0,0,0
+2026-09,V026,IT Services,Moderate,0,0,0,0
+2026-10,V026,IT Services,Moderate,0,0,0,0
+2026-11,V026,IT Services,Moderate,0,0,0,0
+2026-12,V026,IT Services,Moderate,0,0,1,0
+2026-01,V027,Marketing,Low,0,0,0,0
+2026-02,V027,Marketing,Low,0,0,0,0
+2026-03,V027,Marketing,Low,0,0,0,0
+2026-04,V027,Marketing,Low,0,0,0,0
+2026-05,V027,Marketing,Low,0,0,0,0
+2026-06,V027,Marketing,Low,0,0,0,0
+2026-07,V027,Marketing,Low,0,0,0,0
+2026-08,V027,Marketing,Low,0,0,0,0
+2026-09,V027,Marketing,Low,0,0,0,0
+2026-10,V027,Marketing,Low,0,0,0,0
+2026-11,V027,Marketing,Low,0,0,0,0
+2026-12,V027,Marketing,Low,0,0,0,0
+2026-01,V028,IT Services,High,0,0,0,0
+2026-02,V028,IT Services,High,0,0,1,0
+2026-03,V028,IT Services,High,0,0,0,0
+2026-04,V028,IT Services,High,0,0,0,0
+2026-05,V028,IT Services,High,0,0,0,0
+2026-06,V028,IT Services,High,0,0,0,0
+2026-07,V028,IT Services,High,0,0,0,0
+2026-08,V028,IT Services,High,0,0,0,0
+2026-09,V028,IT Services,High,0,0,0,0
+2026-10,V028,IT Services,High,0,0,0,0
+2026-11,V028,IT Services,High,0,1,0,0
+2026-12,V028,IT Services,High,0,0,0,0
+2026-01,V029,Cloud Hosting,Low,0,0,0,0
+2026-02,V029,Cloud Hosting,Low,0,0,0,0
+2026-03,V029,Cloud Hosting,Low,0,0,0,0
+2026-04,V029,Cloud Hosting,Low,0,0,0,0
+2026-05,V029,Cloud Hosting,Low,0,0,1,0
+2026-06,V029,Cloud Hosting,Low,0,0,0,0
+2026-07,V029,Cloud Hosting,Low,0,0,0,0
+2026-08,V029,Cloud Hosting,Low,0,0,0,0
+2026-09,V029,Cloud Hosting,Low,0,0,0,0
+2026-10,V029,Cloud Hosting,Low,0,0,0,0
+2026-11,V029,Cloud Hosting,Low,0,0,0,0
+2026-12,V029,Cloud Hosting,Low,0,0,0,0
+2026-01,V030,Payments,Moderate,0,0,0,0
+2026-02,V030,Payments,Moderate,0,0,0,0
+2026-03,V030,Payments,Moderate,0,0,0,0
+2026-04,V030,Payments,Moderate,0,0,0,0
+2026-05,V030,Payments,Moderate,0,0,0,0
+2026-06,V030,Payments,Moderate,0,0,0,0
+2026-07,V030,Payments,Moderate,0,0,0,0
+2026-08,V030,Payments,Moderate,0,1,0,0
+2026-09,V030,Payments,Moderate,0,1,0,0
+2026-10,V030,Payments,Moderate,0,1,0,0
+2026-11,V030,Payments,Moderate,0,0,0,0
+2026-12,V030,Payments,Moderate,0,0,0,0
+2026-01,V031,Marketing,Low,0,0,0,0
+2026-02,V031,Marketing,Low,0,0,0,0
+2026-03,V031,Marketing,Low,0,0,0,0
+2026-04,V031,Marketing,Low,0,0,0,0
+2026-05,V031,Marketing,Low,0,0,0,0
+2026-06,V031,Marketing,Low,0,0,0,1
+2026-07,V031,Marketing,Low,0,0,0,0
+2026-08,V031,Marketing,Low,0,0,0,0
+2026-09,V031,Marketing,Low,0,0,0,0
+2026-10,V031,Marketing,Low,0,1,0,0
+2026-11,V031,Marketing,Low,0,0,0,0
+2026-12,V031,Marketing,Low,0,0,0,0
+2026-01,V032,Marketing,Low,0,0,0,0
+2026-02,V032,Marketing,Low,0,0,0,0
+2026-03,V032,Marketing,Low,0,0,0,0
+2026-04,V032,Marketing,Low,0,0,0,0
+2026-05,V032,Marketing,Low,0,0,0,0
+2026-06,V032,Marketing,Low,0,0,0,0
+2026-07,V032,Marketing,Low,0,0,0,0
+2026-08,V032,Marketing,Low,0,0,0,0
+2026-09,V032,Marketing,Low,0,0,0,0
+2026-10,V032,Marketing,Low,0,0,0,0
+2026-11,V032,Marketing,Low,0,0,0,0
+2026-12,V032,Marketing,Low,0,0,0,0
+2026-01,V033,Cloud Hosting,Low,0,0,0,0
+2026-02,V033,Cloud Hosting,Low,0,0,0,0
+2026-03,V033,Cloud Hosting,Low,0,0,0,0
+2026-04,V033,Cloud Hosting,Low,0,0,0,0
+2026-05,V033,Cloud Hosting,Low,0,0,0,0
+2026-06,V033,Cloud Hosting,Low,0,0,0,0
+2026-07,V033,Cloud Hosting,Low,0,0,0,0
+2026-08,V033,Cloud Hosting,Low,0,0,0,0
+2026-09,V033,Cloud Hosting,Low,0,0,0,0
+2026-10,V033,Cloud Hosting,Low,0,0,0,0
+2026-11,V033,Cloud Hosting,Low,0,0,0,0
+2026-12,V033,Cloud Hosting,Low,0,0,0,0
+2026-01,V034,Payroll,Moderate,0,0,0,0
+2026-02,V034,Payroll,Moderate,0,0,0,0
+2026-03,V034,Payroll,Moderate,0,0,0,0
+2026-04,V034,Payroll,Moderate,0,0,0,0
+2026-05,V034,Payroll,Moderate,0,0,0,0
+2026-06,V034,Payroll,Moderate,0,0,0,0
+2026-07,V034,Payroll,Moderate,0,0,0,0
+2026-08,V034,Payroll,Moderate,0,0,0,0
+2026-09,V034,Payroll,Moderate,0,0,0,0
+2026-10,V034,Payroll,Moderate,0,0,0,0
+2026-11,V034,Payroll,Moderate,0,1,0,0
+2026-12,V034,Payroll,Moderate,0,1,0,0
+2026-01,V035,IT Services,Moderate,0,0,0,0
+2026-02,V035,IT Services,Moderate,1,0,0,0
+2026-03,V035,IT Services,Moderate,1,0,0,0
+2026-04,V035,IT Services,Moderate,1,0,1,0
+2026-05,V035,IT Services,Moderate,1,0,0,0
+2026-06,V035,IT Services,Moderate,1,0,0,0
+2026-07,V035,IT Services,Moderate,0,0,0,0
+2026-08,V035,IT Services,Moderate,0,0,0,0
+2026-09,V035,IT Services,Moderate,0,0,0,0
+2026-10,V035,IT Services,Moderate,0,0,1,0
+2026-11,V035,IT Services,Moderate,0,0,0,0
+2026-12,V035,IT Services,Moderate,0,0,0,0
+2026-01,V036,Payroll,High,0,0,0,0
+2026-02,V036,Payroll,High,0,0,0,0
+2026-03,V036,Payroll,High,0,0,0,0
+2026-04,V036,Payroll,High,0,0,0,0
+2026-05,V036,Payroll,High,0,0,0,0
+2026-06,V036,Payroll,High,0,0,0,0
+2026-07,V036,Payroll,High,0,0,0,0
+2026-08,V036,Payroll,High,0,0,0,0
+2026-09,V036,Payroll,High,0,0,0,0
+2026-10,V036,Payroll,High,0,0,0,0
+2026-11,V036,Payroll,High,0,0,0,0
+2026-12,V036,Payroll,High,0,0,0,0
+2026-01,V037,Cloud Hosting,High,0,0,0,0
+2026-02,V037,Cloud Hosting,High,0,0,0,0
+2026-03,V037,Cloud Hosting,High,0,0,0,0
+2026-04,V037,Cloud Hosting,High,0,0,0,0
+2026-05,V037,Cloud Hosting,High,0,0,0,0
+2026-06,V037,Cloud Hosting,High,0,0,0,0
+2026-07,V037,Cloud Hosting,High,0,0,0,0
+2026-08,V037,Cloud Hosting,High,0,0,0,0
+2026-09,V037,Cloud Hosting,High,0,0,0,0
+2026-10,V037,Cloud Hosting,High,0,0,0,0
+2026-11,V037,Cloud Hosting,High,0,0,0,0
+2026-12,V037,Cloud Hosting,High,0,0,0,0
+2026-01,V038,Marketing,Critical,0,0,0,0
+2026-02,V038,Marketing,Critical,0,0,0,0
+2026-03,V038,Marketing,Critical,0,0,0,0
+2026-04,V038,Marketing,Critical,0,0,0,0
+2026-05,V038,Marketing,Critical,0,0,0,0
+2026-06,V038,Marketing,Critical,0,0,0,0
+2026-07,V038,Marketing,Critical,0,0,0,0
+2026-08,V038,Marketing,Critical,0,0,0,0
+2026-09,V038,Marketing,Critical,0,0,0,0
+2026-10,V038,Marketing,Critical,0,0,0,0
+2026-11,V038,Marketing,Critical,0,0,0,0
+2026-12,V038,Marketing,Critical,0,0,0,0
+2026-01,V039,Payroll,Moderate,0,0,0,0
+2026-02,V039,Payroll,Moderate,0,0,0,0
+2026-03,V039,Payroll,Moderate,0,0,0,0
+2026-04,V039,Payroll,Moderate,0,0,0,0
+2026-05,V039,Payroll,Moderate,0,0,0,0
+2026-06,V039,Payroll,Moderate,0,0,0,0
+2026-07,V039,Payroll,Moderate,0,0,0,0
+2026-08,V039,Payroll,Moderate,0,0,0,0
+2026-09,V039,Payroll,Moderate,0,0,0,0
+2026-10,V039,Payroll,Moderate,0,0,0,1
+2026-11,V039,Payroll,Moderate,0,0,0,1
+2026-12,V039,Payroll,Moderate,0,0,0,1
+2026-01,V040,IT Services,Critical,0,0,0,0
+2026-02,V040,IT Services,Critical,0,1,0,0
+2026-03,V040,IT Services,Critical,0,1,0,0
+2026-04,V040,IT Services,Critical,0,1,0,0
+2026-05,V040,IT Services,Critical,0,0,0,0
+2026-06,V040,IT Services,Critical,0,0,0,0
+2026-07,V040,IT Services,Critical,0,0,0,0
+2026-08,V040,IT Services,Critical,0,0,0,0
+2026-09,V040,IT Services,Critical,0,0,0,0
+2026-10,V040,IT Services,Critical,0,0,0,0
+2026-11,V040,IT Services,Critical,0,0,0,0
+2026-12,V040,IT Services,Critical,0,0,0,0
+2026-01,V041,Cloud Hosting,Moderate,0,0,0,0
+2026-02,V041,Cloud Hosting,Moderate,0,1,0,0
+2026-03,V041,Cloud Hosting,Moderate,0,0,0,0
+2026-04,V041,Cloud Hosting,Moderate,0,0,0,0
+2026-05,V041,Cloud Hosting,Moderate,0,0,0,0
+2026-06,V041,Cloud Hosting,Moderate,0,0,0,0
+2026-07,V041,Cloud Hosting,Moderate,0,0,0,0
+2026-08,V041,Cloud Hosting,Moderate,0,0,0,0
+2026-09,V041,Cloud Hosting,Moderate,0,0,0,0
+2026-10,V041,Cloud Hosting,Moderate,0,0,0,0
+2026-11,V041,Cloud Hosting,Moderate,0,0,0,0
+2026-12,V041,Cloud Hosting,Moderate,0,0,0,0
+2026-01,V042,IT Services,High,0,0,0,0
+2026-02,V042,IT Services,High,0,0,0,0
+2026-03,V042,IT Services,High,0,0,0,0
+2026-04,V042,IT Services,High,0,0,0,0
+2026-05,V042,IT Services,High,0,0,0,0
+2026-06,V042,IT Services,High,0,0,0,0
+2026-07,V042,IT Services,High,0,0,1,0
+2026-08,V042,IT Services,High,0,0,0,0
+2026-09,V042,IT Services,High,0,0,0,0
+2026-10,V042,IT Services,High,0,0,0,0
+2026-11,V042,IT Services,High,0,0,0,0
+2026-12,V042,IT Services,High,0,0,1,0
+2026-01,V043,IT Services,Critical,0,0,0,0
+2026-02,V043,IT Services,Critical,0,0,0,0
+2026-03,V043,IT Services,Critical,0,0,0,0
+2026-04,V043,IT Services,Critical,0,0,0,0
+2026-05,V043,IT Services,Critical,0,0,0,0
+2026-06,V043,IT Services,Critical,0,0,0,1
+2026-07,V043,IT Services,Critical,0,0,0,0
+2026-08,V043,IT Services,Critical,0,0,0,0
+2026-09,V043,IT Services,Critical,0,0,0,0
+2026-10,V043,IT Services,Critical,0,0,0,0
+2026-11,V043,IT Services,Critical,0,0,0,0
+2026-12,V043,IT Services,Critical,0,0,1,0
+2026-01,V044,Payments,Moderate,0,0,0,0
+2026-02,V044,Payments,Moderate,0,0,0,0
+2026-03,V044,Payments,Moderate,0,0,0,0
+2026-04,V044,Payments,Moderate,0,0,1,0
+2026-05,V044,Payments,Moderate,0,0,0,0
+2026-06,V044,Payments,Moderate,0,0,0,0
+2026-07,V044,Payments,Moderate,0,0,0,0
+2026-08,V044,Payments,Moderate,0,0,0,0
+2026-09,V044,Payments,Moderate,0,0,0,0
+2026-10,V044,Payments,Moderate,0,0,0,0
+2026-11,V044,Payments,Moderate,0,0,0,0
+2026-12,V044,Payments,Moderate,0,0,0,0
+2026-01,V045,Cloud Hosting,High,0,0,0,0
+2026-02,V045,Cloud Hosting,High,0,0,0,0
+2026-03,V045,Cloud Hosting,High,0,0,0,0
+2026-04,V045,Cloud Hosting,High,0,0,0,0
+2026-05,V045,Cloud Hosting,High,0,0,0,0
+2026-06,V045,Cloud Hosting,High,0,1,0,0
+2026-07,V045,Cloud Hosting,High,0,1,0,0
+2026-08,V045,Cloud Hosting,High,0,0,0,0
+2026-09,V045,Cloud Hosting,High,0,0,0,0
+2026-10,V045,Cloud Hosting,High,0,0,0,0
+2026-11,V045,Cloud Hosting,High,0,0,0,0
+2026-12,V045,Cloud Hosting,High,0,0,0,0
+2026-01,V046,Payroll,Critical,0,0,0,0
+2026-02,V046,Payroll,Critical,0,0,0,0
+2026-03,V046,Payroll,Critical,0,0,0,0
+2026-04,V046,Payroll,Critical,1,0,0,1
+2026-05,V046,Payroll,Critical,1,0,0,1
+2026-06,V046,Payroll,Critical,1,0,0,1
+2026-07,V046,Payroll,Critical,0,0,0,1
+2026-08,V046,Payroll,Critical,0,0,0,1
+2026-09,V046,Payroll,Critical,0,0,0,1
+2026-10,V046,Payroll,Critical,0,0,0,1
+2026-11,V046,Payroll,Critical,0,0,0,1
+2026-12,V046,Payroll,Critical,0,0,0,1
+2026-01,V047,Payments,Moderate,0,0,0,0
+2026-02,V047,Payments,Moderate,0,0,0,0
+2026-03,V047,Payments,Moderate,0,0,0,0
+2026-04,V047,Payments,Moderate,0,0,0,0
+2026-05,V047,Payments,Moderate,0,0,0,0
+2026-06,V047,Payments,Moderate,0,0,0,1
+2026-07,V047,Payments,Moderate,0,0,0,1
+2026-08,V047,Payments,Moderate,0,0,0,1
+2026-09,V047,Payments,Moderate,0,0,0,1
+2026-10,V047,Payments,Moderate,0,0,0,1
+2026-11,V047,Payments,Moderate,0,0,0,1
+2026-12,V047,Payments,Moderate,0,0,0,1
+2026-01,V048,Facilities,Critical,0,0,0,0
+2026-02,V048,Facilities,Critical,0,0,0,0
+2026-03,V048,Facilities,Critical,0,0,0,0
+2026-04,V048,Facilities,Critical,0,0,0,0
+2026-05,V048,Facilities,Critical,0,0,0,0
+2026-06,V048,Facilities,Critical,1,1,0,0
+2026-07,V048,Facilities,Critical,1,1,0,0
+2026-08,V048,Facilities,Critical,1,0,0,0
+2026-09,V048,Facilities,Critical,0,0,0,0
+2026-10,V048,Facilities,Critical,0,0,0,0
+2026-11,V048,Facilities,Critical,0,0,0,0
+2026-12,V048,Facilities,Critical,0,0,0,0
+2026-01,V049,Payroll,Moderate,0,0,0,0
+2026-02,V049,Payroll,Moderate,0,0,0,0
+2026-03,V049,Payroll,Moderate,0,0,0,0
+2026-04,V049,Payroll,Moderate,0,0,0,0
+2026-05,V049,Payroll,Moderate,0,0,0,0
+2026-06,V049,Payroll,Moderate,0,0,0,0
+2026-07,V049,Payroll,Moderate,0,0,1,0
+2026-08,V049,Payroll,Moderate,0,0,0,0
+2026-09,V049,Payroll,Moderate,0,0,0,1
+2026-10,V049,Payroll,Moderate,0,0,0,1
+2026-11,V049,Payroll,Moderate,0,0,0,1
+2026-12,V049,Payroll,Moderate,0,0,0,1
+2026-01,V050,IT Services,Low,0,0,0,0
+2026-02,V050,IT Services,Low,0,0,0,0
+2026-03,V050,IT Services,Low,0,0,0,0
+2026-04,V050,IT Services,Low,0,0,0,0
+2026-05,V050,IT Services,Low,0,0,0,0
+2026-06,V050,IT Services,Low,0,0,0,0
+2026-07,V050,IT Services,Low,0,0,0,0
+2026-08,V050,IT Services,Low,0,0,0,0
+2026-09,V050,IT Services,Low,0,0,0,0
+2026-10,V050,IT Services,Low,0,0,0,0
+2026-11,V050,IT Services,Low,0,0,0,0
+2026-12,V050,IT Services,Low,0,0,0,0
+2026-01,V051,Cloud Hosting,Moderate,1,0,0,0
+2026-02,V051,Cloud Hosting,Moderate,1,0,0,0
+2026-03,V051,Cloud Hosting,Moderate,1,0,0,0
+2026-04,V051,Cloud Hosting,Moderate,1,0,0,0
+2026-05,V051,Cloud Hosting,Moderate,0,0,0,0
+2026-06,V051,Cloud Hosting,Moderate,0,0,0,0
+2026-07,V051,Cloud Hosting,Moderate,0,0,0,0
+2026-08,V051,Cloud Hosting,Moderate,0,0,0,0
+2026-09,V051,Cloud Hosting,Moderate,0,1,0,0
+2026-10,V051,Cloud Hosting,Moderate,0,0,0,0
+2026-11,V051,Cloud Hosting,Moderate,0,0,0,0
+2026-12,V051,Cloud Hosting,Moderate,0,0,0,0
+2026-01,V052,Payroll,Moderate,0,0,0,0
+2026-02,V052,Payroll,Moderate,0,0,0,0
+2026-03,V052,Payroll,Moderate,0,0,0,0
+2026-04,V052,Payroll,Moderate,0,0,0,0
+2026-05,V052,Payroll,Moderate,0,0,0,0
+2026-06,V052,Payroll,Moderate,0,0,0,0
+2026-07,V052,Payroll,Moderate,0,0,0,0
+2026-08,V052,Payroll,Moderate,0,0,0,0
+2026-09,V052,Payroll,Moderate,0,0,0,0
+2026-10,V052,Payroll,Moderate,0,0,0,0
+2026-11,V052,Payroll,Moderate,0,0,0,0
+2026-12,V052,Payroll,Moderate,0,0,0,0
+2026-01,V053,Cloud Hosting,Low,0,0,0,0
+2026-02,V053,Cloud Hosting,Low,0,0,0,0
+2026-03,V053,Cloud Hosting,Low,0,0,0,0
+2026-04,V053,Cloud Hosting,Low,1,0,0,0
+2026-05,V053,Cloud Hosting,Low,1,0,0,0
+2026-06,V053,Cloud Hosting,Low,1,0,0,0
+2026-07,V053,Cloud Hosting,Low,1,0,0,0
+2026-08,V053,Cloud Hosting,Low,1,0,0,0
+2026-09,V053,Cloud Hosting,Low,1,0,0,0
+2026-10,V053,Cloud Hosting,Low,1,0,0,0
+2026-11,V053,Cloud Hosting,Low,1,0,0,0
+2026-12,V053,Cloud Hosting,Low,1,0,0,0
+2026-01,V054,Payroll,Moderate,0,0,0,0
+2026-02,V054,Payroll,Moderate,0,0,0,0
+2026-03,V054,Payroll,Moderate,0,0,0,0
+2026-04,V054,Payroll,Moderate,0,0,0,0
+2026-05,V054,Payroll,Moderate,0,0,0,0
+2026-06,V054,Payroll,Moderate,0,0,0,0
+2026-07,V054,Payroll,Moderate,0,0,0,0
+2026-08,V054,Payroll,Moderate,0,0,0,0
+2026-09,V054,Payroll,Moderate,0,0,0,0
+2026-10,V054,Payroll,Moderate,0,0,1,0
+2026-11,V054,Payroll,Moderate,0,0,0,0
+2026-12,V054,Payroll,Moderate,0,0,0,0
+2026-01,V055,Cloud Hosting,Moderate,0,0,0,0
+2026-02,V055,Cloud Hosting,Moderate,0,0,0,0
+2026-03,V055,Cloud Hosting,Moderate,0,0,0,0
+2026-04,V055,Cloud Hosting,Moderate,0,0,0,0
+2026-05,V055,Cloud Hosting,Moderate,0,0,0,0
+2026-06,V055,Cloud Hosting,Moderate,0,0,0,0
+2026-07,V055,Cloud Hosting,Moderate,0,0,0,0
+2026-08,V055,Cloud Hosting,Moderate,0,0,0,0
+2026-09,V055,Cloud Hosting,Moderate,0,0,0,0
+2026-10,V055,Cloud Hosting,Moderate,0,0,0,0
+2026-11,V055,Cloud Hosting,Moderate,0,0,0,0
+2026-12,V055,Cloud Hosting,Moderate,0,0,0,0
+2026-01,V056,Marketing,High,0,0,0,0
+2026-02,V056,Marketing,High,0,0,0,0
+2026-03,V056,Marketing,High,0,0,0,0
+2026-04,V056,Marketing,High,0,0,0,0
+2026-05,V056,Marketing,High,0,0,0,0
+2026-06,V056,Marketing,High,0,0,0,1
+2026-07,V056,Marketing,High,0,0,0,1
+2026-08,V056,Marketing,High,0,0,0,0
+2026-09,V056,Marketing,High,0,0,1,0
+2026-10,V056,Marketing,High,0,0,0,1
+2026-11,V056,Marketing,High,0,0,0,0
+2026-12,V056,Marketing,High,0,0,1,0
+2026-01,V057,Cloud Hosting,Moderate,0,0,0,0
+2026-02,V057,Cloud Hosting,Moderate,0,0,0,0
+2026-03,V057,Cloud Hosting,Moderate,0,0,0,0
+2026-04,V057,Cloud Hosting,Moderate,0,0,0,0
+2026-05,V057,Cloud Hosting,Moderate,0,0,0,0
+2026-06,V057,Cloud Hosting,Moderate,0,0,0,0
+2026-07,V057,Cloud Hosting,Moderate,0,0,0,0
+2026-08,V057,Cloud Hosting,Moderate,0,0,0,0
+2026-09,V057,Cloud Hosting,Moderate,0,0,0,0
+2026-10,V057,Cloud Hosting,Moderate,0,0,0,0
+2026-11,V057,Cloud Hosting,Moderate,0,0,0,0
+2026-12,V057,Cloud Hosting,Moderate,0,0,0,0
+2026-01,V058,Facilities,Moderate,0,0,0,0
+2026-02,V058,Facilities,Moderate,0,0,0,0
+2026-03,V058,Facilities,Moderate,0,0,0,0
+2026-04,V058,Facilities,Moderate,0,0,0,0
+2026-05,V058,Facilities,Moderate,0,0,0,0
+2026-06,V058,Facilities,Moderate,0,0,0,0
+2026-07,V058,Facilities,Moderate,0,0,0,0
+2026-08,V058,Facilities,Moderate,0,0,0,0
+2026-09,V058,Facilities,Moderate,0,0,0,0
+2026-10,V058,Facilities,Moderate,0,0,0,0
+2026-11,V058,Facilities,Moderate,0,0,0,0
+2026-12,V058,Facilities,Moderate,0,0,0,0
+2026-01,V059,Marketing,Moderate,0,0,0,0
+2026-02,V059,Marketing,Moderate,0,0,0,0
+2026-03,V059,Marketing,Moderate,0,0,0,0
+2026-04,V059,Marketing,Moderate,0,0,0,0
+2026-05,V059,Marketing,Moderate,0,1,1,0
+2026-06,V059,Marketing,Moderate,0,0,0,0
+2026-07,V059,Marketing,Moderate,0,0,0,0
+2026-08,V059,Marketing,Moderate,0,0,0,1
+2026-09,V059,Marketing,Moderate,0,0,0,1
+2026-10,V059,Marketing,Moderate,0,0,0,1
+2026-11,V059,Marketing,Moderate,0,0,0,1
+2026-12,V059,Marketing,Moderate,0,0,0,1
+2026-01,V060,Marketing,Low,0,0,0,0
+2026-02,V060,Marketing,Low,0,0,0,0
+2026-03,V060,Marketing,Low,0,0,0,0
+2026-04,V060,Marketing,Low,0,0,0,1
+2026-05,V060,Marketing,Low,0,0,0,1
+2026-06,V060,Marketing,Low,0,0,0,1
+2026-07,V060,Marketing,Low,0,0,0,1
+2026-08,V060,Marketing,Low,0,0,0,0
+2026-09,V060,Marketing,Low,0,0,0,0
+2026-10,V060,Marketing,Low,0,0,0,0
+2026-11,V060,Marketing,Low,0,0,0,0
+2026-12,V060,Marketing,Low,0,0,0,0
+2026-01,V061,Marketing,Moderate,0,0,0,0
+2026-02,V061,Marketing,Moderate,0,0,0,0
+2026-03,V061,Marketing,Moderate,0,0,1,0
+2026-04,V061,Marketing,Moderate,0,0,0,0
+2026-05,V061,Marketing,Moderate,0,0,0,0
+2026-06,V061,Marketing,Moderate,0,0,0,0
+2026-07,V061,Marketing,Moderate,0,0,0,0
+2026-08,V061,Marketing,Moderate,0,0,0,0
+2026-09,V061,Marketing,Moderate,0,0,0,0
+2026-10,V061,Marketing,Moderate,0,0,1,0
+2026-11,V061,Marketing,Moderate,0,0,0,0
+2026-12,V061,Marketing,Moderate,0,0,0,0
+2026-01,V062,Payments,Low,0,0,0,0
+2026-02,V062,Payments,Low,0,0,0,0
+2026-03,V062,Payments,Low,0,0,0,0
+2026-04,V062,Payments,Low,0,0,0,0
+2026-05,V062,Payments,Low,0,0,0,0
+2026-06,V062,Payments,Low,0,0,0,0
+2026-07,V062,Payments,Low,0,0,0,0
+2026-08,V062,Payments,Low,0,0,0,0
+2026-09,V062,Payments,Low,0,0,0,0
+2026-10,V062,Payments,Low,0,0,0,0
+2026-11,V062,Payments,Low,0,0,0,0
+2026-12,V062,Payments,Low,0,0,1,0
+2026-01,V063,Payments,High,1,0,0,0
+2026-02,V063,Payments,High,1,0,0,0
+2026-03,V063,Payments,High,1,0,0,0
+2026-04,V063,Payments,High,0,0,0,0
+2026-05,V063,Payments,High,0,0,0,0
+2026-06,V063,Payments,High,0,0,0,0
+2026-07,V063,Payments,High,0,0,0,0
+2026-08,V063,Payments,High,0,0,0,0
+2026-09,V063,Payments,High,0,1,0,1
+2026-10,V063,Payments,High,0,0,0,1
+2026-11,V063,Payments,High,0,0,0,1
+2026-12,V063,Payments,High,0,0,0,0
+2026-01,V064,Payroll,Moderate,0,1,0,0
+2026-02,V064,Payroll,Moderate,0,1,0,0
+2026-03,V064,Payroll,Moderate,0,0,0,0
+2026-04,V064,Payroll,Moderate,0,0,0,0
+2026-05,V064,Payroll,Moderate,0,0,0,0
+2026-06,V064,Payroll,Moderate,0,0,0,0
+2026-07,V064,Payroll,Moderate,0,0,0,0
+2026-08,V064,Payroll,Moderate,0,0,0,0
+2026-09,V064,Payroll,Moderate,0,0,0,0
+2026-10,V064,Payroll,Moderate,0,0,0,0
+2026-11,V064,Payroll,Moderate,0,0,0,0
+2026-12,V064,Payroll,Moderate,0,0,0,0
+2026-01,V065,Cloud Hosting,Moderate,0,0,0,0
+2026-02,V065,Cloud Hosting,Moderate,0,0,0,0
+2026-03,V065,Cloud Hosting,Moderate,0,0,0,0
+2026-04,V065,Cloud Hosting,Moderate,0,0,0,0
+2026-05,V065,Cloud Hosting,Moderate,0,0,0,0
+2026-06,V065,Cloud Hosting,Moderate,0,0,0,0
+2026-07,V065,Cloud Hosting,Moderate,0,1,0,0
+2026-08,V065,Cloud Hosting,Moderate,0,1,0,0
+2026-09,V065,Cloud Hosting,Moderate,0,1,0,0
+2026-10,V065,Cloud Hosting,Moderate,0,1,0,0
+2026-11,V065,Cloud Hosting,Moderate,0,0,0,0
+2026-12,V065,Cloud Hosting,Moderate,0,0,0,0
+2026-01,V066,Facilities,High,0,0,0,0
+2026-02,V066,Facilities,High,0,0,0,0
+2026-03,V066,Facilities,High,0,0,0,0
+2026-04,V066,Facilities,High,0,0,0,0
+2026-05,V066,Facilities,High,0,0,0,0
+2026-06,V066,Facilities,High,0,0,0,0
+2026-07,V066,Facilities,High,0,0,0,0
+2026-08,V066,Facilities,High,0,1,0,0
+2026-09,V066,Facilities,High,0,0,0,0
+2026-10,V066,Facilities,High,0,0,0,0
+2026-11,V066,Facilities,High,0,0,1,0
+2026-12,V066,Facilities,High,0,0,0,0
+2026-01,V067,Facilities,High,0,0,0,0
+2026-02,V067,Facilities,High,0,0,1,0
+2026-03,V067,Facilities,High,0,0,0,0
+2026-04,V067,Facilities,High,0,0,0,0
+2026-05,V067,Facilities,High,0,0,0,0
+2026-06,V067,Facilities,High,0,0,0,0
+2026-07,V067,Facilities,High,0,0,0,0
+2026-08,V067,Facilities,High,0,0,0,0
+2026-09,V067,Facilities,High,0,1,0,0
+2026-10,V067,Facilities,High,0,0,0,0
+2026-11,V067,Facilities,High,0,0,1,0
+2026-12,V067,Facilities,High,0,0,0,0
+2026-01,V068,Cloud Hosting,Moderate,0,0,0,0
+2026-02,V068,Cloud Hosting,Moderate,0,0,0,0
+2026-03,V068,Cloud Hosting,Moderate,0,1,0,0
+2026-04,V068,Cloud Hosting,Moderate,0,1,1,0
+2026-05,V068,Cloud Hosting,Moderate,0,1,0,0
+2026-06,V068,Cloud Hosting,Moderate,1,0,0,0
+2026-07,V068,Cloud Hosting,Moderate,0,0,0,0
+2026-08,V068,Cloud Hosting,Moderate,0,0,0,0
+2026-09,V068,Cloud Hosting,Moderate,0,0,0,0
+2026-10,V068,Cloud Hosting,Moderate,0,0,0,0
+2026-11,V068,Cloud Hosting,Moderate,0,0,0,0
+2026-12,V068,Cloud Hosting,Moderate,0,0,0,0
+2026-01,V069,Marketing,High,0,1,0,0
+2026-02,V069,Marketing,High,0,1,0,0
+2026-03,V069,Marketing,High,0,1,0,0
+2026-04,V069,Marketing,High,0,0,0,0
+2026-05,V069,Marketing,High,0,0,0,0
+2026-06,V069,Marketing,High,0,0,0,0
+2026-07,V069,Marketing,High,0,0,0,0
+2026-08,V069,Marketing,High,0,0,0,0
+2026-09,V069,Marketing,High,0,0,0,0
+2026-10,V069,Marketing,High,0,0,0,0
+2026-11,V069,Marketing,High,0,0,1,0
+2026-12,V069,Marketing,High,0,0,0,0
+2026-01,V070,Facilities,Moderate,0,0,0,0
+2026-02,V070,Facilities,Moderate,0,0,0,0
+2026-03,V070,Facilities,Moderate,0,0,0,0
+2026-04,V070,Facilities,Moderate,0,0,1,0
+2026-05,V070,Facilities,Moderate,0,0,0,0
+2026-06,V070,Facilities,Moderate,0,0,0,0
+2026-07,V070,Facilities,Moderate,0,0,0,0
+2026-08,V070,Facilities,Moderate,0,1,0,0
+2026-09,V070,Facilities,Moderate,0,0,0,0
+2026-10,V070,Facilities,Moderate,0,0,0,0
+2026-11,V070,Facilities,Moderate,0,0,0,0
+2026-12,V070,Facilities,Moderate,0,0,0,0
+2026-01,V071,Payroll,Low,0,0,0,0
+2026-02,V071,Payroll,Low,0,0,0,0
+2026-03,V071,Payroll,Low,0,0,0,0
+2026-04,V071,Payroll,Low,0,0,0,0
+2026-05,V071,Payroll,Low,0,0,0,0
+2026-06,V071,Payroll,Low,0,0,0,0
+2026-07,V071,Payroll,Low,1,0,0,0
+2026-08,V071,Payroll,Low,1,0,0,0
+2026-09,V071,Payroll,Low,1,0,0,0
+2026-10,V071,Payroll,Low,0,0,0,0
+2026-11,V071,Payroll,Low,0,0,0,0
+2026-12,V071,Payroll,Low,0,0,0,0
+2026-01,V072,Cloud Hosting,Moderate,0,0,0,0
+2026-02,V072,Cloud Hosting,Moderate,0,0,0,0
+2026-03,V072,Cloud Hosting,Moderate,0,0,0,0
+2026-04,V072,Cloud Hosting,Moderate,0,0,0,0
+2026-05,V072,Cloud Hosting,Moderate,0,0,0,0
+2026-06,V072,Cloud Hosting,Moderate,0,0,0,0
+2026-07,V072,Cloud Hosting,Moderate,0,0,0,0
+2026-08,V072,Cloud Hosting,Moderate,0,0,0,0
+2026-09,V072,Cloud Hosting,Moderate,0,0,0,0
+2026-10,V072,Cloud Hosting,Moderate,0,0,0,0
+2026-11,V072,Cloud Hosting,Moderate,0,1,0,0
+2026-12,V072,Cloud Hosting,Moderate,0,1,0,0
+2026-01,V073,Payroll,Low,0,0,0,0
+2026-02,V073,Payroll,Low,0,0,0,0
+2026-03,V073,Payroll,Low,0,0,0,0
+2026-04,V073,Payroll,Low,0,0,0,0
+2026-05,V073,Payroll,Low,0,0,0,0
+2026-06,V073,Payroll,Low,0,0,0,0
+2026-07,V073,Payroll,Low,0,0,0,0
+2026-08,V073,Payroll,Low,0,0,0,0
+2026-09,V073,Payroll,Low,0,0,0,0
+2026-10,V073,Payroll,Low,0,0,0,0
+2026-11,V073,Payroll,Low,0,0,0,0
+2026-12,V073,Payroll,Low,0,0,0,0
+2026-01,V074,Facilities,High,1,0,0,0
+2026-02,V074,Facilities,High,1,0,0,0
+2026-03,V074,Facilities,High,0,0,0,0
+2026-04,V074,Facilities,High,0,0,0,0
+2026-05,V074,Facilities,High,0,0,0,0
+2026-06,V074,Facilities,High,0,0,0,0
+2026-07,V074,Facilities,High,0,0,1,0
+2026-08,V074,Facilities,High,0,0,0,0
+2026-09,V074,Facilities,High,0,0,0,0
+2026-10,V074,Facilities,High,0,0,0,0
+2026-11,V074,Facilities,High,0,0,0,0
+2026-12,V074,Facilities,High,0,0,0,0
+2026-01,V075,Cloud Hosting,High,0,0,0,0
+2026-02,V075,Cloud Hosting,High,0,0,1,0
+2026-03,V075,Cloud Hosting,High,0,0,0,0
+2026-04,V075,Cloud Hosting,High,0,0,0,0
+2026-05,V075,Cloud Hosting,High,0,0,0,0
+2026-06,V075,Cloud Hosting,High,0,0,0,0
+2026-07,V075,Cloud Hosting,High,0,0,0,0
+2026-08,V075,Cloud Hosting,High,0,0,0,0
+2026-09,V075,Cloud Hosting,High,0,0,0,0
+2026-10,V075,Cloud Hosting,High,0,0,0,0
+2026-11,V075,Cloud Hosting,High,0,0,0,0
+2026-12,V075,Cloud Hosting,High,0,0,0,0
+2026-01,V076,Marketing,High,0,0,0,0
+2026-02,V076,Marketing,High,0,0,0,0
+2026-03,V076,Marketing,High,0,0,0,0
+2026-04,V076,Marketing,High,0,0,0,0
+2026-05,V076,Marketing,High,0,0,0,0
+2026-06,V076,Marketing,High,0,0,0,0
+2026-07,V076,Marketing,High,0,0,0,0
+2026-08,V076,Marketing,High,0,0,0,0
+2026-09,V076,Marketing,High,0,0,0,0
+2026-10,V076,Marketing,High,0,1,0,0
+2026-11,V076,Marketing,High,0,0,0,0
+2026-12,V076,Marketing,High,0,0,0,0
+2026-01,V077,Facilities,High,0,0,0,0
+2026-02,V077,Facilities,High,0,0,0,0
+2026-03,V077,Facilities,High,0,0,0,0
+2026-04,V077,Facilities,High,0,0,0,0
+2026-05,V077,Facilities,High,0,0,0,0
+2026-06,V077,Facilities,High,0,0,0,0
+2026-07,V077,Facilities,High,0,0,0,0
+2026-08,V077,Facilities,High,0,0,0,0
+2026-09,V077,Facilities,High,0,0,1,0
+2026-10,V077,Facilities,High,0,0,0,0
+2026-11,V077,Facilities,High,0,0,0,0
+2026-12,V077,Facilities,High,0,0,0,0
+2026-01,V078,IT Services,High,0,0,0,0
+2026-02,V078,IT Services,High,1,0,0,1
+2026-03,V078,IT Services,High,1,0,0,1
+2026-04,V078,IT Services,High,0,0,0,1
+2026-05,V078,IT Services,High,0,0,0,1
+2026-06,V078,IT Services,High,0,0,0,1
+2026-07,V078,IT Services,High,0,0,0,1
+2026-08,V078,IT Services,High,0,0,0,1
+2026-09,V078,IT Services,High,0,0,1,1
+2026-10,V078,IT Services,High,0,0,0,0
+2026-11,V078,IT Services,High,0,0,1,0
+2026-12,V078,IT Services,High,0,0,0,0
+2026-01,V079,Payroll,High,0,0,0,0
+2026-02,V079,Payroll,High,0,0,0,0
+2026-03,V079,Payroll,High,0,0,0,0
+2026-04,V079,Payroll,High,0,1,0,0
+2026-05,V079,Payroll,High,0,1,0,0
+2026-06,V079,Payroll,High,0,0,0,1
+2026-07,V079,Payroll,High,0,0,0,0
+2026-08,V079,Payroll,High,0,0,0,0
+2026-09,V079,Payroll,High,0,0,0,0
+2026-10,V079,Payroll,High,0,0,0,0
+2026-11,V079,Payroll,High,0,0,0,0
+2026-12,V079,Payroll,High,0,0,0,0
+2026-01,V080,Payroll,Low,0,0,0,0
+2026-02,V080,Payroll,Low,0,0,0,0
+2026-03,V080,Payroll,Low,0,0,0,0
+2026-04,V080,Payroll,Low,0,0,0,0
+2026-05,V080,Payroll,Low,0,0,0,0
+2026-06,V080,Payroll,Low,0,0,0,0
+2026-07,V080,Payroll,Low,0,0,0,0
+2026-08,V080,Payroll,Low,0,0,0,0
+2026-09,V080,Payroll,Low,0,0,0,0
+2026-10,V080,Payroll,Low,0,0,0,0
+2026-11,V080,Payroll,Low,0,0,1,0
+2026-12,V080,Payroll,Low,0,0,0,0
+2026-01,V081,IT Services,Moderate,0,0,0,0
+2026-02,V081,IT Services,Moderate,0,0,0,0
+2026-03,V081,IT Services,Moderate,0,0,0,0
+2026-04,V081,IT Services,Moderate,0,0,0,0
+2026-05,V081,IT Services,Moderate,0,0,0,0
+2026-06,V081,IT Services,Moderate,0,0,0,0
+2026-07,V081,IT Services,Moderate,0,0,0,0
+2026-08,V081,IT Services,Moderate,0,1,0,0
+2026-09,V081,IT Services,Moderate,0,1,0,0
+2026-10,V081,IT Services,Moderate,0,0,0,0
+2026-11,V081,IT Services,Moderate,0,0,0,0
+2026-12,V081,IT Services,Moderate,0,0,0,0
+2026-01,V082,IT Services,Critical,0,0,0,0
+2026-02,V082,IT Services,Critical,0,0,0,0
+2026-03,V082,IT Services,Critical,0,0,0,0
+2026-04,V082,IT Services,Critical,0,0,1,0
+2026-05,V082,IT Services,Critical,0,0,0,0
+2026-06,V082,IT Services,Critical,0,0,1,0
+2026-07,V082,IT Services,Critical,0,0,0,0
+2026-08,V082,IT Services,Critical,0,0,0,0
+2026-09,V082,IT Services,Critical,0,0,0,0
+2026-10,V082,IT Services,Critical,0,0,0,0
+2026-11,V082,IT Services,Critical,0,0,0,0
+2026-12,V082,IT Services,Critical,0,0,0,1
+2026-01,V083,Payments,Critical,0,0,0,0
+2026-02,V083,Payments,Critical,0,1,0,0
+2026-03,V083,Payments,Critical,0,0,0,0
+2026-04,V083,Payments,Critical,0,0,0,0
+2026-05,V083,Payments,Critical,0,0,0,0
+2026-06,V083,Payments,Critical,0,0,0,0
+2026-07,V083,Payments,Critical,0,0,0,0
+2026-08,V083,Payments,Critical,0,0,0,0
+2026-09,V083,Payments,Critical,0,0,0,0
+2026-10,V083,Payments,Critical,0,0,0,0
+2026-11,V083,Payments,Critical,0,0,0,0
+2026-12,V083,Payments,Critical,0,0,0,0
+2026-01,V084,Payments,Moderate,0,0,0,0
+2026-02,V084,Payments,Moderate,0,0,0,0
+2026-03,V084,Payments,Moderate,0,0,0,0
+2026-04,V084,Payments,Moderate,0,0,0,0
+2026-05,V084,Payments,Moderate,0,0,0,0
+2026-06,V084,Payments,Moderate,0,0,0,0
+2026-07,V084,Payments,Moderate,0,0,0,0
+2026-08,V084,Payments,Moderate,0,0,0,0
+2026-09,V084,Payments,Moderate,0,0,0,0
+2026-10,V084,Payments,Moderate,0,0,0,0
+2026-11,V084,Payments,Moderate,0,0,0,0
+2026-12,V084,Payments,Moderate,0,0,0,1
+2026-01,V085,Marketing,High,0,0,0,0
+2026-02,V085,Marketing,High,0,0,0,0
+2026-03,V085,Marketing,High,0,0,0,0
+2026-04,V085,Marketing,High,0,0,0,0
+2026-05,V085,Marketing,High,0,0,0,0
+2026-06,V085,Marketing,High,0,0,0,0
+2026-07,V085,Marketing,High,0,0,0,0
+2026-08,V085,Marketing,High,0,0,0,0
+2026-09,V085,Marketing,High,0,0,1,1
+2026-10,V085,Marketing,High,0,0,0,1
+2026-11,V085,Marketing,High,0,0,0,1
+2026-12,V085,Marketing,High,0,0,0,1
+2026-01,V086,IT Services,High,1,1,0,0
+2026-02,V086,IT Services,High,0,1,0,0
+2026-03,V086,IT Services,High,0,1,0,0
+2026-04,V086,IT Services,High,0,0,0,0
+2026-05,V086,IT Services,High,0,0,0,0
+2026-06,V086,IT Services,High,0,0,0,0
+2026-07,V086,IT Services,High,0,0,0,0
+2026-08,V086,IT Services,High,0,0,1,0
+2026-09,V086,IT Services,High,0,0,0,0
+2026-10,V086,IT Services,High,0,0,0,0
+2026-11,V086,IT Services,High,0,0,0,0
+2026-12,V086,IT Services,High,0,0,0,0
+2026-01,V087,Payroll,Moderate,0,0,0,0
+2026-02,V087,Payroll,Moderate,0,0,0,0
+2026-03,V087,Payroll,Moderate,0,0,0,0
+2026-04,V087,Payroll,Moderate,0,0,0,0
+2026-05,V087,Payroll,Moderate,0,0,0,0
+2026-06,V087,Payroll,Moderate,0,0,0,0
+2026-07,V087,Payroll,Moderate,0,0,0,0
+2026-08,V087,Payroll,Moderate,0,0,0,0
+2026-09,V087,Payroll,Moderate,0,0,0,0
+2026-10,V087,Payroll,Moderate,0,1,0,0
+2026-11,V087,Payroll,Moderate,0,1,0,0
+2026-12,V087,Payroll,Moderate,0,0,0,0
+2026-01,V088,Payments,High,1,0,0,0
+2026-02,V088,Payments,High,1,0,0,0
+2026-03,V088,Payments,High,1,0,1,0
+2026-04,V088,Payments,High,0,0,0,0
+2026-05,V088,Payments,High,0,0,1,0
+2026-06,V088,Payments,High,0,0,0,0
+2026-07,V088,Payments,High,0,0,0,0
+2026-08,V088,Payments,High,0,0,0,1
+2026-09,V088,Payments,High,0,0,0,1
+2026-10,V088,Payments,High,0,0,0,1
+2026-11,V088,Payments,High,0,0,0,0
+2026-12,V088,Payments,High,0,0,0,0
+2026-01,V089,Facilities,High,0,0,0,0
+2026-02,V089,Facilities,High,0,1,0,0
+2026-03,V089,Facilities,High,0,0,0,0
+2026-04,V089,Facilities,High,0,0,0,0
+2026-05,V089,Facilities,High,0,0,0,0
+2026-06,V089,Facilities,High,0,0,0,0
+2026-07,V089,Facilities,High,0,0,0,0
+2026-08,V089,Facilities,High,0,0,0,0
+2026-09,V089,Facilities,High,0,0,0,0
+2026-10,V089,Facilities,High,0,0,0,0
+2026-11,V089,Facilities,High,0,0,0,0
+2026-12,V089,Facilities,High,0,0,0,0
+2026-01,V090,Facilities,Low,0,0,0,0
+2026-02,V090,Facilities,Low,0,0,0,0
+2026-03,V090,Facilities,Low,0,0,0,0
+2026-04,V090,Facilities,Low,0,0,0,0
+2026-05,V090,Facilities,Low,0,0,0,0
+2026-06,V090,Facilities,Low,0,0,0,0
+2026-07,V090,Facilities,Low,0,0,0,0
+2026-08,V090,Facilities,Low,0,0,0,0
+2026-09,V090,Facilities,Low,0,0,0,0
+2026-10,V090,Facilities,Low,0,0,0,0
+2026-11,V090,Facilities,Low,0,0,0,0
+2026-12,V090,Facilities,Low,0,0,0,0
+2026-01,V091,Payroll,Moderate,0,0,0,0
+2026-02,V091,Payroll,Moderate,0,0,0,0
+2026-03,V091,Payroll,Moderate,0,0,0,0
+2026-04,V091,Payroll,Moderate,0,0,0,0
+2026-05,V091,Payroll,Moderate,0,0,1,0
+2026-06,V091,Payroll,Moderate,0,0,0,0
+2026-07,V091,Payroll,Moderate,0,0,0,0
+2026-08,V091,Payroll,Moderate,0,0,0,0
+2026-09,V091,Payroll,Moderate,0,0,0,0
+2026-10,V091,Payroll,Moderate,0,0,0,0
+2026-11,V091,Payroll,Moderate,0,0,0,0
+2026-12,V091,Payroll,Moderate,0,0,0,0
+2026-01,V092,Payments,Critical,0,1,0,0
+2026-02,V092,Payments,Critical,0,1,0,0
+2026-03,V092,Payments,Critical,0,0,0,0
+2026-04,V092,Payments,Critical,0,0,0,0
+2026-05,V092,Payments,Critical,0,0,0,0
+2026-06,V092,Payments,Critical,0,0,0,0
+2026-07,V092,Payments,Critical,0,0,0,0
+2026-08,V092,Payments,Critical,0,0,0,0
+2026-09,V092,Payments,Critical,0,0,1,0
+2026-10,V092,Payments,Critical,0,0,0,0
+2026-11,V092,Payments,Critical,0,0,0,0
+2026-12,V092,Payments,Critical,0,0,0,0
+2026-01,V093,Payroll,Moderate,0,0,0,0
+2026-02,V093,Payroll,Moderate,0,0,0,0
+2026-03,V093,Payroll,Moderate,0,0,0,0
+2026-04,V093,Payroll,Moderate,0,0,0,1
+2026-05,V093,Payroll,Moderate,0,1,0,1
+2026-06,V093,Payroll,Moderate,0,1,0,1
+2026-07,V093,Payroll,Moderate,0,1,0,1
+2026-08,V093,Payroll,Moderate,0,1,0,1
+2026-09,V093,Payroll,Moderate,0,0,0,1
+2026-10,V093,Payroll,Moderate,0,0,0,1
+2026-11,V093,Payroll,Moderate,1,0,0,1
+2026-12,V093,Payroll,Moderate,1,0,0,1
+2026-01,V094,Marketing,Moderate,0,0,0,0
+2026-02,V094,Marketing,Moderate,0,0,0,0
+2026-03,V094,Marketing,Moderate,0,0,0,0
+2026-04,V094,Marketing,Moderate,0,0,0,0
+2026-05,V094,Marketing,Moderate,0,0,0,0
+2026-06,V094,Marketing,Moderate,0,0,0,0
+2026-07,V094,Marketing,Moderate,0,0,0,0
+2026-08,V094,Marketing,Moderate,0,0,0,0
+2026-09,V094,Marketing,Moderate,0,0,0,0
+2026-10,V094,Marketing,Moderate,0,0,0,0
+2026-11,V094,Marketing,Moderate,0,0,0,0
+2026-12,V094,Marketing,Moderate,0,0,0,0
+2026-01,V095,Payments,Moderate,0,0,0,0
+2026-02,V095,Payments,Moderate,0,0,0,0
+2026-03,V095,Payments,Moderate,0,0,0,0
+2026-04,V095,Payments,Moderate,0,0,0,0
+2026-05,V095,Payments,Moderate,0,0,0,0
+2026-06,V095,Payments,Moderate,0,0,0,0
+2026-07,V095,Payments,Moderate,0,0,0,0
+2026-08,V095,Payments,Moderate,0,0,1,0
+2026-09,V095,Payments,Moderate,1,0,0,0
+2026-10,V095,Payments,Moderate,1,0,0,0
+2026-11,V095,Payments,Moderate,0,0,0,0
+2026-12,V095,Payments,Moderate,0,1,0,0
+2026-01,V096,Facilities,High,0,0,0,0
+2026-02,V096,Facilities,High,0,0,0,0
+2026-03,V096,Facilities,High,0,1,0,0
+2026-04,V096,Facilities,High,0,1,0,0
+2026-05,V096,Facilities,High,0,0,0,0
+2026-06,V096,Facilities,High,0,0,0,0
+2026-07,V096,Facilities,High,0,0,0,0
+2026-08,V096,Facilities,High,0,0,0,0
+2026-09,V096,Facilities,High,1,0,0,0
+2026-10,V096,Facilities,High,1,0,0,0
+2026-11,V096,Facilities,High,1,0,0,0
+2026-12,V096,Facilities,High,0,0,0,0
+2026-01,V097,Marketing,Moderate,0,0,0,1
+2026-02,V097,Marketing,Moderate,0,0,1,1
+2026-03,V097,Marketing,Moderate,0,0,1,1
+2026-04,V097,Marketing,Moderate,0,0,0,1
+2026-05,V097,Marketing,Moderate,0,0,0,1
+2026-06,V097,Marketing,Moderate,0,0,0,1
+2026-07,V097,Marketing,Moderate,0,0,0,1
+2026-08,V097,Marketing,Moderate,0,0,0,1
+2026-09,V097,Marketing,Moderate,0,0,0,1
+2026-10,V097,Marketing,Moderate,0,0,0,1
+2026-11,V097,Marketing,Moderate,0,0,0,1
+2026-12,V097,Marketing,Moderate,0,0,0,1
+2026-01,V098,Facilities,Moderate,0,0,0,0
+2026-02,V098,Facilities,Moderate,0,0,0,0
+2026-03,V098,Facilities,Moderate,0,0,0,0
+2026-04,V098,Facilities,Moderate,0,0,0,0
+2026-05,V098,Facilities,Moderate,0,0,0,0
+2026-06,V098,Facilities,Moderate,0,0,0,0
+2026-07,V098,Facilities,Moderate,0,0,0,0
+2026-08,V098,Facilities,Moderate,0,0,1,0
+2026-09,V098,Facilities,Moderate,0,0,0,0
+2026-10,V098,Facilities,Moderate,0,0,0,0
+2026-11,V098,Facilities,Moderate,0,0,0,0
+2026-12,V098,Facilities,Moderate,0,0,0,0
+2026-01,V099,Facilities,High,0,0,0,0
+2026-02,V099,Facilities,High,0,0,0,0
+2026-03,V099,Facilities,High,0,0,0,0
+2026-04,V099,Facilities,High,0,0,0,0
+2026-05,V099,Facilities,High,0,0,0,0
+2026-06,V099,Facilities,High,0,0,1,0
+2026-07,V099,Facilities,High,0,0,0,0
+2026-08,V099,Facilities,High,0,0,0,0
+2026-09,V099,Facilities,High,0,0,0,0
+2026-10,V099,Facilities,High,0,0,0,0
+2026-11,V099,Facilities,High,0,0,0,0
+2026-12,V099,Facilities,High,0,0,0,0
+2026-01,V100,Marketing,Moderate,1,0,0,0
+2026-02,V100,Marketing,Moderate,0,0,0,0
+2026-03,V100,Marketing,Moderate,0,0,0,0
+2026-04,V100,Marketing,Moderate,0,0,0,0
+2026-05,V100,Marketing,Moderate,0,0,0,0
+2026-06,V100,Marketing,Moderate,0,0,0,0
+2026-07,V100,Marketing,Moderate,0,0,0,0
+2026-08,V100,Marketing,Moderate,0,0,0,0
+2026-09,V100,Marketing,Moderate,0,0,0,0
+2026-10,V100,Marketing,Moderate,0,0,0,0
+2026-11,V100,Marketing,Moderate,0,0,0,0
+2026-12,V100,Marketing,Moderate,0,0,0,0
+2026-01,V101,Marketing,Moderate,0,0,1,0
+2026-02,V101,Marketing,Moderate,0,0,0,0
+2026-03,V101,Marketing,Moderate,0,0,0,0
+2026-04,V101,Marketing,Moderate,0,0,0,0
+2026-05,V101,Marketing,Moderate,0,0,0,0
+2026-06,V101,Marketing,Moderate,0,0,0,0
+2026-07,V101,Marketing,Moderate,0,0,0,0
+2026-08,V101,Marketing,Moderate,1,0,0,0
+2026-09,V101,Marketing,Moderate,1,0,0,0
+2026-10,V101,Marketing,Moderate,0,1,0,0
+2026-11,V101,Marketing,Moderate,0,1,0,0
+2026-12,V101,Marketing,Moderate,0,1,0,0
+2026-01,V102,Payments,Critical,0,0,0,0
+2026-02,V102,Payments,Critical,0,0,0,1
+2026-03,V102,Payments,Critical,0,0,0,0
+2026-04,V102,Payments,Critical,0,0,0,0
+2026-05,V102,Payments,Critical,0,0,1,0
+2026-06,V102,Payments,Critical,0,0,0,0
+2026-07,V102,Payments,Critical,0,0,0,0
+2026-08,V102,Payments,Critical,0,0,0,0
+2026-09,V102,Payments,Critical,0,0,0,0
+2026-10,V102,Payments,Critical,0,0,0,0
+2026-11,V102,Payments,Critical,0,0,0,0
+2026-12,V102,Payments,Critical,0,0,0,0
+2026-01,V103,Payroll,Moderate,0,0,0,0
+2026-02,V103,Payroll,Moderate,0,0,0,0
+2026-03,V103,Payroll,Moderate,0,1,0,0
+2026-04,V103,Payroll,Moderate,0,0,1,0
+2026-05,V103,Payroll,Moderate,0,0,0,0
+2026-06,V103,Payroll,Moderate,0,0,0,0
+2026-07,V103,Payroll,Moderate,0,0,0,1
+2026-08,V103,Payroll,Moderate,0,0,0,1
+2026-09,V103,Payroll,Moderate,0,0,0,1
+2026-10,V103,Payroll,Moderate,0,0,0,1
+2026-11,V103,Payroll,Moderate,0,0,0,1
+2026-12,V103,Payroll,Moderate,0,0,0,0
+2026-01,V104,Facilities,Moderate,1,0,0,0
+2026-02,V104,Facilities,Moderate,1,0,0,0
+2026-03,V104,Facilities,Moderate,0,0,0,0
+2026-04,V104,Facilities,Moderate,0,0,0,0
+2026-05,V104,Facilities,Moderate,0,0,0,0
+2026-06,V104,Facilities,Moderate,0,0,0,0
+2026-07,V104,Facilities,Moderate,0,0,0,0
+2026-08,V104,Facilities,Moderate,0,1,0,1
+2026-09,V104,Facilities,Moderate,0,1,0,1
+2026-10,V104,Facilities,Moderate,0,1,0,1
+2026-11,V104,Facilities,Moderate,0,0,0,1
+2026-12,V104,Facilities,Moderate,0,0,0,1
+2026-01,V105,Facilities,Moderate,0,0,0,0
+2026-02,V105,Facilities,Moderate,0,0,0,0
+2026-03,V105,Facilities,Moderate,0,0,0,0
+2026-04,V105,Facilities,Moderate,0,0,0,0
+2026-05,V105,Facilities,Moderate,0,0,0,0
+2026-06,V105,Facilities,Moderate,1,0,0,0
+2026-07,V105,Facilities,Moderate,1,0,0,0
+2026-08,V105,Facilities,Moderate,1,0,0,0
+2026-09,V105,Facilities,Moderate,1,0,0,0
+2026-10,V105,Facilities,Moderate,0,0,0,0
+2026-11,V105,Facilities,Moderate,0,0,0,0
+2026-12,V105,Facilities,Moderate,0,0,0,0
+2026-01,V106,Payments,Moderate,0,0,0,0
+2026-02,V106,Payments,Moderate,0,0,0,0
+2026-03,V106,Payments,Moderate,0,0,0,0
+2026-04,V106,Payments,Moderate,0,0,0,0
+2026-05,V106,Payments,Moderate,0,0,0,0
+2026-06,V106,Payments,Moderate,0,0,0,0
+2026-07,V106,Payments,Moderate,0,0,0,0
+2026-08,V106,Payments,Moderate,0,0,0,0
+2026-09,V106,Payments,Moderate,0,0,0,0
+2026-10,V106,Payments,Moderate,0,0,1,0
+2026-11,V106,Payments,Moderate,0,0,0,0
+2026-12,V106,Payments,Moderate,0,0,0,0
+2026-01,V107,Payments,Low,0,0,0,0
+2026-02,V107,Payments,Low,0,0,0,0
+2026-03,V107,Payments,Low,0,0,0,0
+2026-04,V107,Payments,Low,0,0,0,0
+2026-05,V107,Payments,Low,0,0,0,0
+2026-06,V107,Payments,Low,0,0,0,0
+2026-07,V107,Payments,Low,0,0,0,0
+2026-08,V107,Payments,Low,0,0,0,0
+2026-09,V107,Payments,Low,0,0,0,0
+2026-10,V107,Payments,Low,0,0,0,0
+2026-11,V107,Payments,Low,0,0,0,0
+2026-12,V107,Payments,Low,0,0,1,0
+2026-01,V108,Facilities,Moderate,0,0,0,0
+2026-02,V108,Facilities,Moderate,0,0,0,0
+2026-03,V108,Facilities,Moderate,0,0,0,0
+2026-04,V108,Facilities,Moderate,0,0,0,0
+2026-05,V108,Facilities,Moderate,0,0,0,0
+2026-06,V108,Facilities,Moderate,0,0,0,0
+2026-07,V108,Facilities,Moderate,0,0,0,0
+2026-08,V108,Facilities,Moderate,0,0,0,0
+2026-09,V108,Facilities,Moderate,0,0,0,0
+2026-10,V108,Facilities,Moderate,0,0,0,1
+2026-11,V108,Facilities,Moderate,0,1,0,1
+2026-12,V108,Facilities,Moderate,0,0,0,0
+2026-01,V109,IT Services,Moderate,0,0,0,0
+2026-02,V109,IT Services,Moderate,0,0,0,0
+2026-03,V109,IT Services,Moderate,0,0,0,0
+2026-04,V109,IT Services,Moderate,0,0,0,0
+2026-05,V109,IT Services,Moderate,0,0,0,0
+2026-06,V109,IT Services,Moderate,0,0,0,0
+2026-07,V109,IT Services,Moderate,0,0,0,0
+2026-08,V109,IT Services,Moderate,0,0,0,0
+2026-09,V109,IT Services,Moderate,0,0,1,0
+2026-10,V109,IT Services,Moderate,0,0,0,0
+2026-11,V109,IT Services,Moderate,0,0,0,0
+2026-12,V109,IT Services,Moderate,0,0,0,0
+2026-01,V110,Payroll,Moderate,0,0,0,0
+2026-02,V110,Payroll,Moderate,0,0,0,0
+2026-03,V110,Payroll,Moderate,0,0,0,0
+2026-04,V110,Payroll,Moderate,0,0,0,0
+2026-05,V110,Payroll,Moderate,0,0,0,0
+2026-06,V110,Payroll,Moderate,0,0,0,0
+2026-07,V110,Payroll,Moderate,0,0,0,0
+2026-08,V110,Payroll,Moderate,0,0,0,0
+2026-09,V110,Payroll,Moderate,0,0,0,0
+2026-10,V110,Payroll,Moderate,0,0,0,0
+2026-11,V110,Payroll,Moderate,0,0,0,0
+2026-12,V110,Payroll,Moderate,0,0,0,0
+2026-01,V111,Cloud Hosting,Critical,0,0,0,1
+2026-02,V111,Cloud Hosting,Critical,0,0,0,1
+2026-03,V111,Cloud Hosting,Critical,0,0,0,1
+2026-04,V111,Cloud Hosting,Critical,0,0,0,1
+2026-05,V111,Cloud Hosting,Critical,0,0,0,0
+2026-06,V111,Cloud Hosting,Critical,0,0,0,0
+2026-07,V111,Cloud Hosting,Critical,0,0,1,0
+2026-08,V111,Cloud Hosting,Critical,0,0,0,0
+2026-09,V111,Cloud Hosting,Critical,0,0,0,0
+2026-10,V111,Cloud Hosting,Critical,0,0,0,0
+2026-11,V111,Cloud Hosting,Critical,0,1,0,0
+2026-12,V111,Cloud Hosting,Critical,0,1,0,0
+2026-01,V112,IT Services,Moderate,0,0,0,0
+2026-02,V112,IT Services,Moderate,0,0,0,0
+2026-03,V112,IT Services,Moderate,0,0,0,0
+2026-04,V112,IT Services,Moderate,0,0,0,0
+2026-05,V112,IT Services,Moderate,0,0,0,0
+2026-06,V112,IT Services,Moderate,0,0,0,0
+2026-07,V112,IT Services,Moderate,0,0,0,0
+2026-08,V112,IT Services,Moderate,0,0,0,0
+2026-09,V112,IT Services,Moderate,0,0,0,0
+2026-10,V112,IT Services,Moderate,0,0,0,0
+2026-11,V112,IT Services,Moderate,0,0,0,0
+2026-12,V112,IT Services,Moderate,0,0,0,0
+2026-01,V113,Cloud Hosting,Low,1,0,0,0
+2026-02,V113,Cloud Hosting,Low,1,0,0,0
+2026-03,V113,Cloud Hosting,Low,1,0,0,0
+2026-04,V113,Cloud Hosting,Low,0,0,0,0
+2026-05,V113,Cloud Hosting,Low,0,0,0,0
+2026-06,V113,Cloud Hosting,Low,0,0,0,0
+2026-07,V113,Cloud Hosting,Low,0,0,0,0
+2026-08,V113,Cloud Hosting,Low,0,0,0,0
+2026-09,V113,Cloud Hosting,Low,0,0,0,0
+2026-10,V113,Cloud Hosting,Low,0,0,0,0
+2026-11,V113,Cloud Hosting,Low,0,1,0,0
+2026-12,V113,Cloud Hosting,Low,0,0,0,0
+2026-01,V114,IT Services,Low,0,0,1,0
+2026-02,V114,IT Services,Low,0,0,0,0
+2026-03,V114,IT Services,Low,0,0,0,0
+2026-04,V114,IT Services,Low,0,0,0,0
+2026-05,V114,IT Services,Low,0,0,0,0
+2026-06,V114,IT Services,Low,0,0,0,0
+2026-07,V114,IT Services,Low,0,0,0,0
+2026-08,V114,IT Services,Low,0,0,0,0
+2026-09,V114,IT Services,Low,0,0,0,0
+2026-10,V114,IT Services,Low,0,0,0,0
+2026-11,V114,IT Services,Low,0,0,1,0
+2026-12,V114,IT Services,Low,0,0,0,0
+2026-01,V115,Payroll,High,0,0,0,0
+2026-02,V115,Payroll,High,0,0,0,0
+2026-03,V115,Payroll,High,0,0,0,0
+2026-04,V115,Payroll,High,0,0,0,0
+2026-05,V115,Payroll,High,0,0,0,0
+2026-06,V115,Payroll,High,0,0,0,0
+2026-07,V115,Payroll,High,0,0,0,0
+2026-08,V115,Payroll,High,0,0,0,0
+2026-09,V115,Payroll,High,0,0,0,0
+2026-10,V115,Payroll,High,0,0,0,0
+2026-11,V115,Payroll,High,0,0,0,0
+2026-12,V115,Payroll,High,0,0,0,0
+2026-01,V116,Marketing,Moderate,0,0,0,0
+2026-02,V116,Marketing,Moderate,0,0,0,0
+2026-03,V116,Marketing,Moderate,0,0,0,0
+2026-04,V116,Marketing,Moderate,0,0,0,0
+2026-05,V116,Marketing,Moderate,0,0,0,0
+2026-06,V116,Marketing,Moderate,0,0,0,0
+2026-07,V116,Marketing,Moderate,0,0,0,0
+2026-08,V116,Marketing,Moderate,0,0,0,0
+2026-09,V116,Marketing,Moderate,0,0,0,0
+2026-10,V116,Marketing,Moderate,0,0,0,0
+2026-11,V116,Marketing,Moderate,0,0,0,0
+2026-12,V116,Marketing,Moderate,0,0,0,0
+2026-01,V117,IT Services,Moderate,0,0,0,0
+2026-02,V117,IT Services,Moderate,0,0,0,0
+2026-03,V117,IT Services,Moderate,0,0,0,0
+2026-04,V117,IT Services,Moderate,0,0,0,0
+2026-05,V117,IT Services,Moderate,0,0,0,0
+2026-06,V117,IT Services,Moderate,0,0,0,0
+2026-07,V117,IT Services,Moderate,0,0,0,0
+2026-08,V117,IT Services,Moderate,0,0,0,1
+2026-09,V117,IT Services,Moderate,0,0,0,0
+2026-10,V117,IT Services,Moderate,0,0,0,0
+2026-11,V117,IT Services,Moderate,0,0,0,0
+2026-12,V117,IT Services,Moderate,0,0,0,0
+2026-01,V118,Cloud Hosting,Moderate,0,0,0,0
+2026-02,V118,Cloud Hosting,Moderate,0,0,0,0
+2026-03,V118,Cloud Hosting,Moderate,0,0,0,0
+2026-04,V118,Cloud Hosting,Moderate,0,0,0,0
+2026-05,V118,Cloud Hosting,Moderate,0,0,0,0
+2026-06,V118,Cloud Hosting,Moderate,0,0,0,0
+2026-07,V118,Cloud Hosting,Moderate,0,0,0,0
+2026-08,V118,Cloud Hosting,Moderate,0,0,0,0
+2026-09,V118,Cloud Hosting,Moderate,0,0,0,0
+2026-10,V118,Cloud Hosting,Moderate,0,0,1,0
+2026-11,V118,Cloud Hosting,Moderate,0,0,0,0
+2026-12,V118,Cloud Hosting,Moderate,0,0,0,0
+2026-01,V119,Marketing,Critical,0,0,0,0
+2026-02,V119,Marketing,Critical,0,0,0,0
+2026-03,V119,Marketing,Critical,0,0,0,0
+2026-04,V119,Marketing,Critical,0,0,0,0
+2026-05,V119,Marketing,Critical,0,0,0,0
+2026-06,V119,Marketing,Critical,0,0,0,0
+2026-07,V119,Marketing,Critical,0,0,0,0
+2026-08,V119,Marketing,Critical,0,0,0,0
+2026-09,V119,Marketing,Critical,0,0,0,0
+2026-10,V119,Marketing,Critical,0,0,0,0
+2026-11,V119,Marketing,Critical,1,0,0,0
+2026-12,V119,Marketing,Critical,1,0,0,0
+2026-01,V120,Facilities,Moderate,1,0,0,0
+2026-02,V120,Facilities,Moderate,1,0,0,0
+2026-03,V120,Facilities,Moderate,0,0,1,0
+2026-04,V120,Facilities,Moderate,0,0,0,0
+2026-05,V120,Facilities,Moderate,0,0,0,0
+2026-06,V120,Facilities,Moderate,0,0,0,0
+2026-07,V120,Facilities,Moderate,0,0,0,0
+2026-08,V120,Facilities,Moderate,0,1,0,0
+2026-09,V120,Facilities,Moderate,0,0,0,0
+2026-10,V120,Facilities,Moderate,0,0,0,0
+2026-11,V120,Facilities,Moderate,0,0,0,0
+2026-12,V120,Facilities,Moderate,0,0,1,0
+2026-01,V121,Facilities,High,0,0,0,0
+2026-02,V121,Facilities,High,0,0,0,0
+2026-03,V121,Facilities,High,0,0,0,0
+2026-04,V121,Facilities,High,0,0,0,0
+2026-05,V121,Facilities,High,0,0,0,0
+2026-06,V121,Facilities,High,0,1,0,0
+2026-07,V121,Facilities,High,0,1,0,0
+2026-08,V121,Facilities,High,0,0,0,0
+2026-09,V121,Facilities,High,0,0,0,0
+2026-10,V121,Facilities,High,0,0,0,0
+2026-11,V121,Facilities,High,0,0,0,0
+2026-12,V121,Facilities,High,0,0,0,0
+2026-01,V122,Payments,Low,0,0,0,0
+2026-02,V122,Payments,Low,0,0,0,0
+2026-03,V122,Payments,Low,0,0,0,0
+2026-04,V122,Payments,Low,0,0,0,0
+2026-05,V122,Payments,Low,0,0,0,0
+2026-06,V122,Payments,Low,0,0,0,0
+2026-07,V122,Payments,Low,0,0,0,0
+2026-08,V122,Payments,Low,0,0,0,0
+2026-09,V122,Payments,Low,0,0,1,0
+2026-10,V122,Payments,Low,0,0,0,0
+2026-11,V122,Payments,Low,0,0,0,0
+2026-12,V122,Payments,Low,0,0,0,0
+2026-01,V123,IT Services,Moderate,0,0,1,0
+2026-02,V123,IT Services,Moderate,0,0,0,0
+2026-03,V123,IT Services,Moderate,1,0,0,0
+2026-04,V123,IT Services,Moderate,1,0,0,0
+2026-05,V123,IT Services,Moderate,1,0,0,0
+2026-06,V123,IT Services,Moderate,0,0,0,0
+2026-07,V123,IT Services,Moderate,0,0,0,0
+2026-08,V123,IT Services,Moderate,0,0,0,0
+2026-09,V123,IT Services,Moderate,0,0,0,0
+2026-10,V123,IT Services,Moderate,0,0,0,0
+2026-11,V123,IT Services,Moderate,0,0,0,0
+2026-12,V123,IT Services,Moderate,0,0,0,0
+2026-01,V124,Payments,Critical,0,0,0,0
+2026-02,V124,Payments,Critical,0,0,0,0
+2026-03,V124,Payments,Critical,0,0,0,0
+2026-04,V124,Payments,Critical,0,0,0,0
+2026-05,V124,Payments,Critical,0,0,0,0
+2026-06,V124,Payments,Critical,0,0,0,0
+2026-07,V124,Payments,Critical,0,0,0,0
+2026-08,V124,Payments,Critical,0,0,0,0
+2026-09,V124,Payments,Critical,0,0,0,0
+2026-10,V124,Payments,Critical,0,0,0,0
+2026-11,V124,Payments,Critical,0,0,0,0
+2026-12,V124,Payments,Critical,0,0,0,0
+2026-01,V125,Marketing,High,0,0,0,0
+2026-02,V125,Marketing,High,0,0,0,0
+2026-03,V125,Marketing,High,0,0,0,0
+2026-04,V125,Marketing,High,0,0,0,0
+2026-05,V125,Marketing,High,0,0,0,0
+2026-06,V125,Marketing,High,0,0,0,0
+2026-07,V125,Marketing,High,0,0,0,0
+2026-08,V125,Marketing,High,0,0,0,0
+2026-09,V125,Marketing,High,0,0,0,0
+2026-10,V125,Marketing,High,0,0,0,0
+2026-11,V125,Marketing,High,0,0,1,0
+2026-12,V125,Marketing,High,0,0,0,0
+2026-01,V126,Facilities,Critical,0,0,0,0
+2026-02,V126,Facilities,Critical,0,0,1,0
+2026-03,V126,Facilities,Critical,0,0,0,0
+2026-04,V126,Facilities,Critical,0,0,0,0
+2026-05,V126,Facilities,Critical,0,0,0,0
+2026-06,V126,Facilities,Critical,0,0,0,0
+2026-07,V126,Facilities,Critical,0,0,0,0
+2026-08,V126,Facilities,Critical,0,0,0,0
+2026-09,V126,Facilities,Critical,0,0,0,0
+2026-10,V126,Facilities,Critical,1,0,0,0
+2026-11,V126,Facilities,Critical,1,0,0,0
+2026-12,V126,Facilities,Critical,1,0,0,0
+2026-01,V127,Payroll,Critical,0,0,0,0
+2026-02,V127,Payroll,Critical,0,0,0,0
+2026-03,V127,Payroll,Critical,0,0,0,0
+2026-04,V127,Payroll,Critical,0,0,0,0
+2026-05,V127,Payroll,Critical,0,0,0,0
+2026-06,V127,Payroll,Critical,0,0,0,0
+2026-07,V127,Payroll,Critical,0,0,0,0
+2026-08,V127,Payroll,Critical,0,0,0,0
+2026-09,V127,Payroll,Critical,0,0,0,0
+2026-10,V127,Payroll,Critical,0,1,0,0
+2026-11,V127,Payroll,Critical,0,1,0,0
+2026-12,V127,Payroll,Critical,0,0,0,0
+2026-01,V128,Marketing,Moderate,0,0,0,0
+2026-02,V128,Marketing,Moderate,0,0,0,0
+2026-03,V128,Marketing,Moderate,0,0,0,0
+2026-04,V128,Marketing,Moderate,0,0,0,0
+2026-05,V128,Marketing,Moderate,0,0,0,0
+2026-06,V128,Marketing,Moderate,0,0,0,0
+2026-07,V128,Marketing,Moderate,0,0,0,0
+2026-08,V128,Marketing,Moderate,0,0,0,0
+2026-09,V128,Marketing,Moderate,0,1,0,0
+2026-10,V128,Marketing,Moderate,0,1,0,0
+2026-11,V128,Marketing,Moderate,0,1,0,0
+2026-12,V128,Marketing,Moderate,0,1,0,0
+2026-01,V129,Facilities,Low,0,0,0,0
+2026-02,V129,Facilities,Low,0,0,0,0
+2026-03,V129,Facilities,Low,0,0,0,0
+2026-04,V129,Facilities,Low,0,0,0,0
+2026-05,V129,Facilities,Low,0,0,0,0
+2026-06,V129,Facilities,Low,0,0,0,0
+2026-07,V129,Facilities,Low,0,0,0,0
+2026-08,V129,Facilities,Low,0,0,0,0
+2026-09,V129,Facilities,Low,0,0,0,0
+2026-10,V129,Facilities,Low,0,0,0,0
+2026-11,V129,Facilities,Low,0,1,0,0
+2026-12,V129,Facilities,Low,0,1,0,0
+2026-01,V130,Marketing,Moderate,0,0,0,0
+2026-02,V130,Marketing,Moderate,0,0,0,0
+2026-03,V130,Marketing,Moderate,0,0,0,0
+2026-04,V130,Marketing,Moderate,0,0,0,0
+2026-05,V130,Marketing,Moderate,0,0,0,0
+2026-06,V130,Marketing,Moderate,0,0,0,0
+2026-07,V130,Marketing,Moderate,0,0,0,1
+2026-08,V130,Marketing,Moderate,0,0,0,1
+2026-09,V130,Marketing,Moderate,0,0,0,1
+2026-10,V130,Marketing,Moderate,0,0,0,0
+2026-11,V130,Marketing,Moderate,0,0,1,0
+2026-12,V130,Marketing,Moderate,0,0,0,0
+2026-01,V131,Cloud Hosting,Moderate,0,0,0,0
+2026-02,V131,Cloud Hosting,Moderate,0,0,0,0
+2026-03,V131,Cloud Hosting,Moderate,0,0,0,0
+2026-04,V131,Cloud Hosting,Moderate,0,0,0,0
+2026-05,V131,Cloud Hosting,Moderate,0,0,0,0
+2026-06,V131,Cloud Hosting,Moderate,0,0,0,0
+2026-07,V131,Cloud Hosting,Moderate,0,0,0,0
+2026-08,V131,Cloud Hosting,Moderate,0,0,0,0
+2026-09,V131,Cloud Hosting,Moderate,0,0,0,0
+2026-10,V131,Cloud Hosting,Moderate,0,0,0,0
+2026-11,V131,Cloud Hosting,Moderate,0,0,0,0
+2026-12,V131,Cloud Hosting,Moderate,0,0,0,0
+2026-01,V132,Payroll,High,0,0,0,0
+2026-02,V132,Payroll,High,0,0,0,0
+2026-03,V132,Payroll,High,1,0,0,0
+2026-04,V132,Payroll,High,0,1,0,0
+2026-05,V132,Payroll,High,0,1,0,0
+2026-06,V132,Payroll,High,0,0,0,0
+2026-07,V132,Payroll,High,0,0,0,0
+2026-08,V132,Payroll,High,0,0,0,0
+2026-09,V132,Payroll,High,0,0,0,0
+2026-10,V132,Payroll,High,0,0,0,0
+2026-11,V132,Payroll,High,0,0,0,0
+2026-12,V132,Payroll,High,0,0,0,0
+2026-01,V133,Payroll,Moderate,0,0,0,0
+2026-02,V133,Payroll,Moderate,0,0,0,0
+2026-03,V133,Payroll,Moderate,0,0,0,0
+2026-04,V133,Payroll,Moderate,0,0,0,0
+2026-05,V133,Payroll,Moderate,0,0,0,0
+2026-06,V133,Payroll,Moderate,0,0,0,0
+2026-07,V133,Payroll,Moderate,0,0,0,0
+2026-08,V133,Payroll,Moderate,0,0,0,0
+2026-09,V133,Payroll,Moderate,0,0,0,0
+2026-10,V133,Payroll,Moderate,0,0,0,0
+2026-11,V133,Payroll,Moderate,0,0,0,0
+2026-12,V133,Payroll,Moderate,0,0,0,0
+2026-01,V134,Marketing,Moderate,0,0,0,0
+2026-02,V134,Marketing,Moderate,0,0,0,0
+2026-03,V134,Marketing,Moderate,0,0,0,0
+2026-04,V134,Marketing,Moderate,0,0,1,0
+2026-05,V134,Marketing,Moderate,0,0,0,0
+2026-06,V134,Marketing,Moderate,0,0,0,0
+2026-07,V134,Marketing,Moderate,0,0,0,0
+2026-08,V134,Marketing,Moderate,0,0,0,0
+2026-09,V134,Marketing,Moderate,0,0,0,1
+2026-10,V134,Marketing,Moderate,0,0,0,1
+2026-11,V134,Marketing,Moderate,0,0,0,1
+2026-12,V134,Marketing,Moderate,0,0,0,0
+2026-01,V135,Cloud Hosting,High,0,0,0,0
+2026-02,V135,Cloud Hosting,High,0,0,0,0
+2026-03,V135,Cloud Hosting,High,0,0,0,0
+2026-04,V135,Cloud Hosting,High,0,0,0,0
+2026-05,V135,Cloud Hosting,High,0,0,0,0
+2026-06,V135,Cloud Hosting,High,0,0,1,0
+2026-07,V135,Cloud Hosting,High,0,0,0,0
+2026-08,V135,Cloud Hosting,High,0,0,0,0
+2026-09,V135,Cloud Hosting,High,0,0,0,0
+2026-10,V135,Cloud Hosting,High,0,0,0,0
+2026-11,V135,Cloud Hosting,High,0,0,0,0
+2026-12,V135,Cloud Hosting,High,0,0,0,0
+2026-01,V136,Cloud Hosting,Moderate,0,0,0,0
+2026-02,V136,Cloud Hosting,Moderate,0,0,0,0
+2026-03,V136,Cloud Hosting,Moderate,0,0,0,0
+2026-04,V136,Cloud Hosting,Moderate,0,0,0,0
+2026-05,V136,Cloud Hosting,Moderate,0,0,0,0
+2026-06,V136,Cloud Hosting,Moderate,0,0,0,0
+2026-07,V136,Cloud Hosting,Moderate,0,0,0,0
+2026-08,V136,Cloud Hosting,Moderate,0,0,0,0
+2026-09,V136,Cloud Hosting,Moderate,0,0,0,0
+2026-10,V136,Cloud Hosting,Moderate,0,0,0,0
+2026-11,V136,Cloud Hosting,Moderate,0,0,0,0
+2026-12,V136,Cloud Hosting,Moderate,0,0,0,0
+2026-01,V137,Marketing,High,0,0,0,0
+2026-02,V137,Marketing,High,0,0,0,0
+2026-03,V137,Marketing,High,0,0,0,0
+2026-04,V137,Marketing,High,0,0,0,0
+2026-05,V137,Marketing,High,0,0,1,0
+2026-06,V137,Marketing,High,0,0,0,0
+2026-07,V137,Marketing,High,0,0,0,0
+2026-08,V137,Marketing,High,0,0,0,0
+2026-09,V137,Marketing,High,0,0,0,0
+2026-10,V137,Marketing,High,0,0,0,0
+2026-11,V137,Marketing,High,0,0,0,0
+2026-12,V137,Marketing,High,0,0,1,0
+2026-01,V138,IT Services,Moderate,0,0,0,0
+2026-02,V138,IT Services,Moderate,0,0,0,0
+2026-03,V138,IT Services,Moderate,0,0,0,0
+2026-04,V138,IT Services,Moderate,0,1,0,0
+2026-05,V138,IT Services,Moderate,0,1,0,1
+2026-06,V138,IT Services,Moderate,0,1,1,1
+2026-07,V138,IT Services,Moderate,0,1,0,1
+2026-08,V138,IT Services,Moderate,0,0,0,1
+2026-09,V138,IT Services,Moderate,0,0,0,0
+2026-10,V138,IT Services,Moderate,0,0,0,0
+2026-11,V138,IT Services,Moderate,0,0,0,0
+2026-12,V138,IT Services,Moderate,0,0,0,0
+2026-01,V139,IT Services,Low,0,0,0,0
+2026-02,V139,IT Services,Low,0,0,0,0
+2026-03,V139,IT Services,Low,0,0,0,0
+2026-04,V139,IT Services,Low,0,0,0,0
+2026-05,V139,IT Services,Low,0,0,0,0
+2026-06,V139,IT Services,Low,0,0,0,0
+2026-07,V139,IT Services,Low,0,0,0,0
+2026-08,V139,IT Services,Low,0,0,0,0
+2026-09,V139,IT Services,Low,0,0,0,0
+2026-10,V139,IT Services,Low,0,0,0,0
+2026-11,V139,IT Services,Low,0,0,0,0
+2026-12,V139,IT Services,Low,0,0,0,0
+2026-01,V140,Marketing,Moderate,0,0,0,0
+2026-02,V140,Marketing,Moderate,0,0,0,0
+2026-03,V140,Marketing,Moderate,0,0,0,0
+2026-04,V140,Marketing,Moderate,0,0,0,0
+2026-05,V140,Marketing,Moderate,0,0,0,0
+2026-06,V140,Marketing,Moderate,0,0,0,0
+2026-07,V140,Marketing,Moderate,0,0,0,0
+2026-08,V140,Marketing,Moderate,0,0,0,0
+2026-09,V140,Marketing,Moderate,0,0,0,0
+2026-10,V140,Marketing,Moderate,0,0,0,0
+2026-11,V140,Marketing,Moderate,0,0,0,0
+2026-12,V140,Marketing,Moderate,0,0,0,0
+2026-01,V141,Payments,High,0,0,0,0
+2026-02,V141,Payments,High,0,0,0,0
+2026-03,V141,Payments,High,0,0,0,0
+2026-04,V141,Payments,High,0,0,0,0
+2026-05,V141,Payments,High,0,0,0,0
+2026-06,V141,Payments,High,0,0,0,0
+2026-07,V141,Payments,High,0,0,0,0
+2026-08,V141,Payments,High,0,1,0,0
+2026-09,V141,Payments,High,0,0,0,0
+2026-10,V141,Payments,High,0,0,0,0
+2026-11,V141,Payments,High,0,0,0,0
+2026-12,V141,Payments,High,0,0,0,0
+2026-01,V142,Marketing,High,0,0,0,0
+2026-02,V142,Marketing,High,0,0,0,0
+2026-03,V142,Marketing,High,0,0,0,0
+2026-04,V142,Marketing,High,1,0,0,0
+2026-05,V142,Marketing,High,1,0,0,0
+2026-06,V142,Marketing,High,1,0,0,0
+2026-07,V142,Marketing,High,1,0,1,0
+2026-08,V142,Marketing,High,0,0,0,0
+2026-09,V142,Marketing,High,0,0,0,0
+2026-10,V142,Marketing,High,0,0,0,0
+2026-11,V142,Marketing,High,0,0,0,0
+2026-12,V142,Marketing,High,0,0,0,0
+2026-01,V143,Facilities,Moderate,0,0,0,0
+2026-02,V143,Facilities,Moderate,0,0,0,0
+2026-03,V143,Facilities,Moderate,0,0,0,0
+2026-04,V143,Facilities,Moderate,0,0,0,0
+2026-05,V143,Facilities,Moderate,0,0,0,0
+2026-06,V143,Facilities,Moderate,0,0,0,0
+2026-07,V143,Facilities,Moderate,0,0,0,0
+2026-08,V143,Facilities,Moderate,0,0,0,0
+2026-09,V143,Facilities,Moderate,0,0,0,0
+2026-10,V143,Facilities,Moderate,0,0,0,0
+2026-11,V143,Facilities,Moderate,0,0,0,0
+2026-12,V143,Facilities,Moderate,0,0,0,0
+2026-01,V144,Payments,Low,0,0,0,0
+2026-02,V144,Payments,Low,0,0,0,0
+2026-03,V144,Payments,Low,1,0,0,0
+2026-04,V144,Payments,Low,0,0,0,0
+2026-05,V144,Payments,Low,0,0,0,0
+2026-06,V144,Payments,Low,0,0,0,0
+2026-07,V144,Payments,Low,0,0,0,0
+2026-08,V144,Payments,Low,0,0,0,0
+2026-09,V144,Payments,Low,0,0,0,0
+2026-10,V144,Payments,Low,0,0,0,0
+2026-11,V144,Payments,Low,0,0,0,0
+2026-12,V144,Payments,Low,0,0,0,0
+2026-01,V145,Payroll,Moderate,0,0,1,0
+2026-02,V145,Payroll,Moderate,0,0,0,0
+2026-03,V145,Payroll,Moderate,0,0,0,0
+2026-04,V145,Payroll,Moderate,0,0,0,0
+2026-05,V145,Payroll,Moderate,0,0,0,0
+2026-06,V145,Payroll,Moderate,0,0,0,0
+2026-07,V145,Payroll,Moderate,0,0,0,0
+2026-08,V145,Payroll,Moderate,0,0,0,0
+2026-09,V145,Payroll,Moderate,0,0,0,0
+2026-10,V145,Payroll,Moderate,0,0,0,0
+2026-11,V145,Payroll,Moderate,0,0,0,0
+2026-12,V145,Payroll,Moderate,0,0,0,0
+2026-01,V146,Facilities,Moderate,0,0,0,0
+2026-02,V146,Facilities,Moderate,0,0,0,0
+2026-03,V146,Facilities,Moderate,0,0,0,0
+2026-04,V146,Facilities,Moderate,0,0,0,0
+2026-05,V146,Facilities,Moderate,0,0,0,0
+2026-06,V146,Facilities,Moderate,0,0,0,0
+2026-07,V146,Facilities,Moderate,0,0,0,0
+2026-08,V146,Facilities,Moderate,1,0,0,0
+2026-09,V146,Facilities,Moderate,0,0,0,0
+2026-10,V146,Facilities,Moderate,0,0,0,0
+2026-11,V146,Facilities,Moderate,0,0,0,0
+2026-12,V146,Facilities,Moderate,0,0,0,0
+2026-01,V147,Facilities,Critical,0,0,0,0
+2026-02,V147,Facilities,Critical,0,0,0,0
+2026-03,V147,Facilities,Critical,0,0,0,0
+2026-04,V147,Facilities,Critical,0,0,0,0
+2026-05,V147,Facilities,Critical,0,0,0,0
+2026-06,V147,Facilities,Critical,0,0,0,0
+2026-07,V147,Facilities,Critical,0,0,0,0
+2026-08,V147,Facilities,Critical,0,1,0,0
+2026-09,V147,Facilities,Critical,0,0,1,0
+2026-10,V147,Facilities,Critical,0,0,0,0
+2026-11,V147,Facilities,Critical,0,0,0,0
+2026-12,V147,Facilities,Critical,0,0,0,0
+2026-01,V148,Facilities,Moderate,0,0,0,0
+2026-02,V148,Facilities,Moderate,0,0,0,0
+2026-03,V148,Facilities,Moderate,0,0,0,0
+2026-04,V148,Facilities,Moderate,0,0,0,0
+2026-05,V148,Facilities,Moderate,0,0,0,0
+2026-06,V148,Facilities,Moderate,0,0,0,0
+2026-07,V148,Facilities,Moderate,0,0,0,0
+2026-08,V148,Facilities,Moderate,0,0,0,0
+2026-09,V148,Facilities,Moderate,0,0,0,0
+2026-10,V148,Facilities,Moderate,0,0,0,0
+2026-11,V148,Facilities,Moderate,0,0,1,0
+2026-12,V148,Facilities,Moderate,0,0,0,0
+2026-01,V149,Facilities,Moderate,0,0,0,0
+2026-02,V149,Facilities,Moderate,0,0,0,0
+2026-03,V149,Facilities,Moderate,0,0,0,0
+2026-04,V149,Facilities,Moderate,0,0,0,0
+2026-05,V149,Facilities,Moderate,0,0,0,0
+2026-06,V149,Facilities,Moderate,0,0,0,0
+2026-07,V149,Facilities,Moderate,0,0,0,0
+2026-08,V149,Facilities,Moderate,0,0,0,0
+2026-09,V149,Facilities,Moderate,0,0,0,0
+2026-10,V149,Facilities,Moderate,0,0,0,0
+2026-11,V149,Facilities,Moderate,0,0,0,0
+2026-12,V149,Facilities,Moderate,0,0,0,0
+2026-01,V150,Cloud Hosting,High,0,0,0,0
+2026-02,V150,Cloud Hosting,High,0,0,0,0
+2026-03,V150,Cloud Hosting,High,0,0,0,0
+2026-04,V150,Cloud Hosting,High,0,0,0,0
+2026-05,V150,Cloud Hosting,High,0,0,0,0
+2026-06,V150,Cloud Hosting,High,0,0,0,0
+2026-07,V150,Cloud Hosting,High,0,0,0,0
+2026-08,V150,Cloud Hosting,High,0,0,0,0
+2026-09,V150,Cloud Hosting,High,0,0,0,0
+2026-10,V150,Cloud Hosting,High,0,0,0,0
+2026-11,V150,Cloud Hosting,High,0,0,0,0
+2026-12,V150,Cloud Hosting,High,0,0,0,0
+2026-01,V151,Marketing,High,0,0,0,1
+2026-02,V151,Marketing,High,0,0,1,1
+2026-03,V151,Marketing,High,0,0,0,1
+2026-04,V151,Marketing,High,0,0,0,0
+2026-05,V151,Marketing,High,0,0,0,0
+2026-06,V151,Marketing,High,0,0,1,0
+2026-07,V151,Marketing,High,0,0,0,0
+2026-08,V151,Marketing,High,0,0,0,0
+2026-09,V151,Marketing,High,0,0,0,0
+2026-10,V151,Marketing,High,0,0,0,0
+2026-11,V151,Marketing,High,0,0,0,0
+2026-12,V151,Marketing,High,0,0,0,0
+2026-01,V152,Marketing,High,0,0,1,0
+2026-02,V152,Marketing,High,0,0,0,0
+2026-03,V152,Marketing,High,0,1,0,0
+2026-04,V152,Marketing,High,0,0,0,0
+2026-05,V152,Marketing,High,0,0,0,0
+2026-06,V152,Marketing,High,0,0,0,0
+2026-07,V152,Marketing,High,0,0,0,1
+2026-08,V152,Marketing,High,0,0,0,0
+2026-09,V152,Marketing,High,0,0,0,0
+2026-10,V152,Marketing,High,0,0,0,0
+2026-11,V152,Marketing,High,0,0,0,0
+2026-12,V152,Marketing,High,0,0,0,0
+2026-01,V153,Facilities,Moderate,1,0,0,0
+2026-02,V153,Facilities,Moderate,1,0,0,0
+2026-03,V153,Facilities,Moderate,1,0,0,0
+2026-04,V153,Facilities,Moderate,0,0,0,0
+2026-05,V153,Facilities,Moderate,0,0,0,0
+2026-06,V153,Facilities,Moderate,0,0,0,0
+2026-07,V153,Facilities,Moderate,0,0,0,0
+2026-08,V153,Facilities,Moderate,0,0,0,0
+2026-09,V153,Facilities,Moderate,0,0,0,0
+2026-10,V153,Facilities,Moderate,0,0,0,0
+2026-11,V153,Facilities,Moderate,0,0,0,0
+2026-12,V153,Facilities,Moderate,0,0,0,0
+2026-01,V154,Facilities,High,0,0,0,0
+2026-02,V154,Facilities,High,0,0,0,0
+2026-03,V154,Facilities,High,0,0,0,0
+2026-04,V154,Facilities,High,0,0,0,0
+2026-05,V154,Facilities,High,0,0,0,0
+2026-06,V154,Facilities,High,0,0,0,0
+2026-07,V154,Facilities,High,0,0,0,0
+2026-08,V154,Facilities,High,0,0,0,0
+2026-09,V154,Facilities,High,0,0,0,0
+2026-10,V154,Facilities,High,0,0,0,0
+2026-11,V154,Facilities,High,0,0,0,0
+2026-12,V154,Facilities,High,0,0,0,0
+2026-01,V155,Payments,Critical,0,0,0,0
+2026-02,V155,Payments,Critical,0,0,0,0
+2026-03,V155,Payments,Critical,0,0,0,0
+2026-04,V155,Payments,Critical,0,0,0,0
+2026-05,V155,Payments,Critical,0,0,0,0
+2026-06,V155,Payments,Critical,0,0,0,0
+2026-07,V155,Payments,Critical,0,0,0,0
+2026-08,V155,Payments,Critical,0,0,0,0
+2026-09,V155,Payments,Critical,0,0,0,0
+2026-10,V155,Payments,Critical,0,0,0,0
+2026-11,V155,Payments,Critical,0,0,0,0
+2026-12,V155,Payments,Critical,0,0,0,0
+2026-01,V156,Marketing,Moderate,0,0,0,0
+2026-02,V156,Marketing,Moderate,0,1,0,0
+2026-03,V156,Marketing,Moderate,0,0,0,0
+2026-04,V156,Marketing,Moderate,0,0,0,0
+2026-05,V156,Marketing,Moderate,0,0,0,0
+2026-06,V156,Marketing,Moderate,0,0,0,0
+2026-07,V156,Marketing,Moderate,0,0,0,0
+2026-08,V156,Marketing,Moderate,0,0,0,0
+2026-09,V156,Marketing,Moderate,0,0,0,0
+2026-10,V156,Marketing,Moderate,0,0,0,0
+2026-11,V156,Marketing,Moderate,0,0,0,0
+2026-12,V156,Marketing,Moderate,0,0,0,0
+2026-01,V157,Facilities,High,0,0,0,0
+2026-02,V157,Facilities,High,0,0,0,0
+2026-03,V157,Facilities,High,0,0,0,0
+2026-04,V157,Facilities,High,0,0,0,0
+2026-05,V157,Facilities,High,0,0,0,0
+2026-06,V157,Facilities,High,0,0,0,0
+2026-07,V157,Facilities,High,0,1,0,0
+2026-08,V157,Facilities,High,0,1,0,0
+2026-09,V157,Facilities,High,0,0,0,0
+2026-10,V157,Facilities,High,0,0,1,0
+2026-11,V157,Facilities,High,1,0,0,0
+2026-12,V157,Facilities,High,1,0,0,0
+2026-01,V158,Facilities,High,0,0,0,0
+2026-02,V158,Facilities,High,0,0,0,0
+2026-03,V158,Facilities,High,0,0,0,0
+2026-04,V158,Facilities,High,0,0,0,1
+2026-05,V158,Facilities,High,0,0,0,1
+2026-06,V158,Facilities,High,0,0,0,1
+2026-07,V158,Facilities,High,0,0,0,0
+2026-08,V158,Facilities,High,0,0,0,0
+2026-09,V158,Facilities,High,0,0,0,0
+2026-10,V158,Facilities,High,0,0,0,0
+2026-11,V158,Facilities,High,0,0,0,0
+2026-12,V158,Facilities,High,0,0,0,0
+2026-01,V159,Payments,Moderate,0,0,0,0
+2026-02,V159,Payments,Moderate,0,0,0,0
+2026-03,V159,Payments,Moderate,0,0,0,0
+2026-04,V159,Payments,Moderate,0,0,0,0
+2026-05,V159,Payments,Moderate,0,1,0,0
+2026-06,V159,Payments,Moderate,0,1,0,0
+2026-07,V159,Payments,Moderate,0,0,0,0
+2026-08,V159,Payments,Moderate,0,0,0,0
+2026-09,V159,Payments,Moderate,0,0,0,0
+2026-10,V159,Payments,Moderate,0,0,1,0
+2026-11,V159,Payments,Moderate,0,0,0,0
+2026-12,V159,Payments,Moderate,0,0,0,0
+2026-01,V160,Facilities,Low,0,0,0,0
+2026-02,V160,Facilities,Low,0,0,0,0
+2026-03,V160,Facilities,Low,0,0,0,0
+2026-04,V160,Facilities,Low,0,0,0,0
+2026-05,V160,Facilities,Low,0,0,0,0
+2026-06,V160,Facilities,Low,0,0,0,0
+2026-07,V160,Facilities,Low,0,0,0,0
+2026-08,V160,Facilities,Low,0,0,0,1
+2026-09,V160,Facilities,Low,0,0,0,1
+2026-10,V160,Facilities,Low,0,1,0,1
+2026-11,V160,Facilities,Low,1,1,0,0
+2026-12,V160,Facilities,Low,0,0,0,0
+2026-01,V161,Cloud Hosting,Moderate,0,0,0,0
+2026-02,V161,Cloud Hosting,Moderate,0,0,0,0
+2026-03,V161,Cloud Hosting,Moderate,0,0,0,0
+2026-04,V161,Cloud Hosting,Moderate,0,0,0,0
+2026-05,V161,Cloud Hosting,Moderate,0,0,0,0
+2026-06,V161,Cloud Hosting,Moderate,0,0,0,0
+2026-07,V161,Cloud Hosting,Moderate,0,0,0,0
+2026-08,V161,Cloud Hosting,Moderate,0,1,0,1
+2026-09,V161,Cloud Hosting,Moderate,0,0,0,1
+2026-10,V161,Cloud Hosting,Moderate,0,0,0,1
+2026-11,V161,Cloud Hosting,Moderate,0,0,1,1
+2026-12,V161,Cloud Hosting,Moderate,0,0,0,1
+2026-01,V162,IT Services,Critical,0,0,0,0
+2026-02,V162,IT Services,Critical,0,0,0,0
+2026-03,V162,IT Services,Critical,0,0,0,0
+2026-04,V162,IT Services,Critical,0,0,0,0
+2026-05,V162,IT Services,Critical,0,0,0,0
+2026-06,V162,IT Services,Critical,0,0,0,0
+2026-07,V162,IT Services,Critical,0,1,1,0
+2026-08,V162,IT Services,Critical,0,0,0,0
+2026-09,V162,IT Services,Critical,0,0,0,0
+2026-10,V162,IT Services,Critical,0,0,0,0
+2026-11,V162,IT Services,Critical,0,0,0,0
+2026-12,V162,IT Services,Critical,0,0,0,0
+2026-01,V163,Marketing,Moderate,0,0,0,0
+2026-02,V163,Marketing,Moderate,0,0,0,0
+2026-03,V163,Marketing,Moderate,0,0,0,0
+2026-04,V163,Marketing,Moderate,0,0,0,0
+2026-05,V163,Marketing,Moderate,0,0,1,0
+2026-06,V163,Marketing,Moderate,0,0,0,0
+2026-07,V163,Marketing,Moderate,0,0,0,0
+2026-08,V163,Marketing,Moderate,0,0,0,0
+2026-09,V163,Marketing,Moderate,0,0,0,0
+2026-10,V163,Marketing,Moderate,0,0,0,0
+2026-11,V163,Marketing,Moderate,0,0,0,0
+2026-12,V163,Marketing,Moderate,0,0,0,0
+2026-01,V164,Payroll,Moderate,0,0,0,0
+2026-02,V164,Payroll,Moderate,0,0,0,0
+2026-03,V164,Payroll,Moderate,0,0,0,0
+2026-04,V164,Payroll,Moderate,1,0,0,0
+2026-05,V164,Payroll,Moderate,1,0,0,0
+2026-06,V164,Payroll,Moderate,0,0,0,0
+2026-07,V164,Payroll,Moderate,0,0,0,0
+2026-08,V164,Payroll,Moderate,0,0,0,0
+2026-09,V164,Payroll,Moderate,0,0,0,0
+2026-10,V164,Payroll,Moderate,0,0,0,0
+2026-11,V164,Payroll,Moderate,0,0,0,0
+2026-12,V164,Payroll,Moderate,0,0,0,0
+2026-01,V165,IT Services,Moderate,0,0,0,1
+2026-02,V165,IT Services,Moderate,0,0,0,1
+2026-03,V165,IT Services,Moderate,0,0,0,1
+2026-04,V165,IT Services,Moderate,0,0,0,1
+2026-05,V165,IT Services,Moderate,0,0,0,0
+2026-06,V165,IT Services,Moderate,0,0,0,0
+2026-07,V165,IT Services,Moderate,0,0,0,0
+2026-08,V165,IT Services,Moderate,0,0,0,0
+2026-09,V165,IT Services,Moderate,0,0,0,0
+2026-10,V165,IT Services,Moderate,0,0,0,0
+2026-11,V165,IT Services,Moderate,0,0,0,0
+2026-12,V165,IT Services,Moderate,0,0,0,0
+2026-01,V166,Payments,Moderate,0,0,0,0
+2026-02,V166,Payments,Moderate,0,0,0,0
+2026-03,V166,Payments,Moderate,0,0,0,0
+2026-04,V166,Payments,Moderate,0,0,0,0
+2026-05,V166,Payments,Moderate,0,0,0,0
+2026-06,V166,Payments,Moderate,0,0,0,0
+2026-07,V166,Payments,Moderate,0,0,0,0
+2026-08,V166,Payments,Moderate,0,0,0,0
+2026-09,V166,Payments,Moderate,0,0,0,0
+2026-10,V166,Payments,Moderate,0,0,0,0
+2026-11,V166,Payments,Moderate,0,0,0,0
+2026-12,V166,Payments,Moderate,0,0,1,0
+2026-01,V167,Payroll,High,0,0,0,0
+2026-02,V167,Payroll,High,0,0,0,0
+2026-03,V167,Payroll,High,0,0,0,0
+2026-04,V167,Payroll,High,0,0,0,0
+2026-05,V167,Payroll,High,1,0,0,0
+2026-06,V167,Payroll,High,1,0,0,0
+2026-07,V167,Payroll,High,1,0,0,0
+2026-08,V167,Payroll,High,1,0,0,0
+2026-09,V167,Payroll,High,1,0,0,0
+2026-10,V167,Payroll,High,0,0,0,0
+2026-11,V167,Payroll,High,0,0,0,1
+2026-12,V167,Payroll,High,0,0,0,0
+2026-01,V168,Cloud Hosting,Moderate,0,0,0,0
+2026-02,V168,Cloud Hosting,Moderate,0,0,0,0
+2026-03,V168,Cloud Hosting,Moderate,0,0,0,0
+2026-04,V168,Cloud Hosting,Moderate,0,0,0,0
+2026-05,V168,Cloud Hosting,Moderate,0,0,0,0
+2026-06,V168,Cloud Hosting,Moderate,0,0,0,0
+2026-07,V168,Cloud Hosting,Moderate,0,0,0,0
+2026-08,V168,Cloud Hosting,Moderate,0,0,0,0
+2026-09,V168,Cloud Hosting,Moderate,0,0,0,0
+2026-10,V168,Cloud Hosting,Moderate,0,0,1,0
+2026-11,V168,Cloud Hosting,Moderate,0,0,0,0
+2026-12,V168,Cloud Hosting,Moderate,0,1,0,0
+2026-01,V169,Payroll,Moderate,0,0,0,0
+2026-02,V169,Payroll,Moderate,0,0,0,0
+2026-03,V169,Payroll,Moderate,0,0,0,0
+2026-04,V169,Payroll,Moderate,0,0,0,0
+2026-05,V169,Payroll,Moderate,0,0,0,0
+2026-06,V169,Payroll,Moderate,0,0,0,1
+2026-07,V169,Payroll,Moderate,0,0,0,0
+2026-08,V169,Payroll,Moderate,0,0,0,0
+2026-09,V169,Payroll,Moderate,0,0,0,0
+2026-10,V169,Payroll,Moderate,0,0,0,0
+2026-11,V169,Payroll,Moderate,0,0,0,0
+2026-12,V169,Payroll,Moderate,0,0,0,0
+2026-01,V170,Facilities,Moderate,0,0,0,0
+2026-02,V170,Facilities,Moderate,0,0,0,0
+2026-03,V170,Facilities,Moderate,0,0,0,0
+2026-04,V170,Facilities,Moderate,0,0,0,0
+2026-05,V170,Facilities,Moderate,0,0,0,0
+2026-06,V170,Facilities,Moderate,0,0,0,0
+2026-07,V170,Facilities,Moderate,0,1,0,0
+2026-08,V170,Facilities,Moderate,0,1,0,0
+2026-09,V170,Facilities,Moderate,0,1,0,0
+2026-10,V170,Facilities,Moderate,0,1,0,0
+2026-11,V170,Facilities,Moderate,1,1,0,0
+2026-12,V170,Facilities,Moderate,0,0,0,0
+2026-01,V171,Payments,Moderate,0,0,0,0
+2026-02,V171,Payments,Moderate,0,0,0,0
+2026-03,V171,Payments,Moderate,0,0,0,0
+2026-04,V171,Payments,Moderate,0,0,0,0
+2026-05,V171,Payments,Moderate,0,0,0,0
+2026-06,V171,Payments,Moderate,0,0,0,0
+2026-07,V171,Payments,Moderate,0,0,0,0
+2026-08,V171,Payments,Moderate,0,0,0,0
+2026-09,V171,Payments,Moderate,0,0,0,0
+2026-10,V171,Payments,Moderate,0,0,0,0
+2026-11,V171,Payments,Moderate,0,0,0,0
+2026-12,V171,Payments,Moderate,0,0,0,0
+2026-01,V172,Payments,High,0,0,0,0
+2026-02,V172,Payments,High,0,1,0,0
+2026-03,V172,Payments,High,0,1,0,0
+2026-04,V172,Payments,High,0,1,1,0
+2026-05,V172,Payments,High,0,0,0,0
+2026-06,V172,Payments,High,0,0,0,0
+2026-07,V172,Payments,High,0,0,0,0
+2026-08,V172,Payments,High,0,0,0,0
+2026-09,V172,Payments,High,0,0,0,0
+2026-10,V172,Payments,High,0,0,0,0
+2026-11,V172,Payments,High,0,0,0,0
+2026-12,V172,Payments,High,0,0,0,0
+2026-01,V173,Payroll,Moderate,0,0,0,0
+2026-02,V173,Payroll,Moderate,0,0,1,0
+2026-03,V173,Payroll,Moderate,0,0,0,0
+2026-04,V173,Payroll,Moderate,0,0,0,0
+2026-05,V173,Payroll,Moderate,0,0,0,0
+2026-06,V173,Payroll,Moderate,1,0,0,0
+2026-07,V173,Payroll,Moderate,1,0,0,0
+2026-08,V173,Payroll,Moderate,0,0,0,0
+2026-09,V173,Payroll,Moderate,0,0,0,0
+2026-10,V173,Payroll,Moderate,0,0,0,0
+2026-11,V173,Payroll,Moderate,0,0,0,0
+2026-12,V173,Payroll,Moderate,0,0,0,0
+2026-01,V174,Payments,High,0,0,0,0
+2026-02,V174,Payments,High,0,0,0,0
+2026-03,V174,Payments,High,1,0,0,0
+2026-04,V174,Payments,High,0,0,0,0
+2026-05,V174,Payments,High,0,0,0,0
+2026-06,V174,Payments,High,0,0,0,0
+2026-07,V174,Payments,High,0,0,0,0
+2026-08,V174,Payments,High,0,0,0,0
+2026-09,V174,Payments,High,0,0,0,0
+2026-10,V174,Payments,High,0,0,0,0
+2026-11,V174,Payments,High,0,0,0,0
+2026-12,V174,Payments,High,0,0,0,0
+2026-01,V175,IT Services,Moderate,0,0,0,0
+2026-02,V175,IT Services,Moderate,0,0,0,0
+2026-03,V175,IT Services,Moderate,0,0,0,0
+2026-04,V175,IT Services,Moderate,0,0,0,0
+2026-05,V175,IT Services,Moderate,0,0,0,0
+2026-06,V175,IT Services,Moderate,0,0,0,0
+2026-07,V175,IT Services,Moderate,0,0,0,0
+2026-08,V175,IT Services,Moderate,0,0,0,0
+2026-09,V175,IT Services,Moderate,0,0,0,0
+2026-10,V175,IT Services,Moderate,0,0,0,0
+2026-11,V175,IT Services,Moderate,0,0,0,0
+2026-12,V175,IT Services,Moderate,0,0,0,0
+2026-01,V176,IT Services,Moderate,0,0,0,0
+2026-02,V176,IT Services,Moderate,0,0,1,0
+2026-03,V176,IT Services,Moderate,0,0,0,0
+2026-04,V176,IT Services,Moderate,0,0,1,0
+2026-05,V176,IT Services,Moderate,0,0,0,0
+2026-06,V176,IT Services,Moderate,0,0,0,0
+2026-07,V176,IT Services,Moderate,0,0,0,0
+2026-08,V176,IT Services,Moderate,0,0,0,0
+2026-09,V176,IT Services,Moderate,0,0,0,0
+2026-10,V176,IT Services,Moderate,0,0,0,0
+2026-11,V176,IT Services,Moderate,0,0,0,0
+2026-12,V176,IT Services,Moderate,1,0,0,0
+2026-01,V177,Cloud Hosting,Low,0,0,0,0
+2026-02,V177,Cloud Hosting,Low,0,0,0,0
+2026-03,V177,Cloud Hosting,Low,0,0,0,0
+2026-04,V177,Cloud Hosting,Low,0,0,0,0
+2026-05,V177,Cloud Hosting,Low,0,0,0,0
+2026-06,V177,Cloud Hosting,Low,0,0,0,0
+2026-07,V177,Cloud Hosting,Low,1,0,0,0
+2026-08,V177,Cloud Hosting,Low,0,0,0,0
+2026-09,V177,Cloud Hosting,Low,0,0,0,0
+2026-10,V177,Cloud Hosting,Low,0,0,0,0
+2026-11,V177,Cloud Hosting,Low,0,0,0,0
+2026-12,V177,Cloud Hosting,Low,0,0,1,0
+2026-01,V178,Cloud Hosting,Low,1,0,0,0
+2026-02,V178,Cloud Hosting,Low,0,0,0,0
+2026-03,V178,Cloud Hosting,Low,0,0,0,0
+2026-04,V178,Cloud Hosting,Low,0,0,0,0
+2026-05,V178,Cloud Hosting,Low,0,0,0,0
+2026-06,V178,Cloud Hosting,Low,0,0,0,0
+2026-07,V178,Cloud Hosting,Low,0,0,0,0
+2026-08,V178,Cloud Hosting,Low,0,1,0,0
+2026-09,V178,Cloud Hosting,Low,0,0,0,0
+2026-10,V178,Cloud Hosting,Low,0,0,0,0
+2026-11,V178,Cloud Hosting,Low,0,0,0,0
+2026-12,V178,Cloud Hosting,Low,0,0,0,0
+2026-01,V179,Facilities,Low,0,0,0,0
+2026-02,V179,Facilities,Low,0,0,0,0
+2026-03,V179,Facilities,Low,0,0,0,0
+2026-04,V179,Facilities,Low,0,0,0,0
+2026-05,V179,Facilities,Low,0,1,0,0
+2026-06,V179,Facilities,Low,1,1,0,0
+2026-07,V179,Facilities,Low,0,1,0,0
+2026-08,V179,Facilities,Low,0,0,0,0
+2026-09,V179,Facilities,Low,0,0,0,0
+2026-10,V179,Facilities,Low,0,0,0,0
+2026-11,V179,Facilities,Low,0,0,0,0
+2026-12,V179,Facilities,Low,0,0,0,0
+2026-01,V180,Marketing,Moderate,0,0,0,0
+2026-02,V180,Marketing,Moderate,0,0,0,0
+2026-03,V180,Marketing,Moderate,0,0,0,0
+2026-04,V180,Marketing,Moderate,0,0,0,0
+2026-05,V180,Marketing,Moderate,0,0,0,0
+2026-06,V180,Marketing,Moderate,0,0,0,0
+2026-07,V180,Marketing,Moderate,0,0,0,0
+2026-08,V180,Marketing,Moderate,0,0,0,0
+2026-09,V180,Marketing,Moderate,0,0,0,0
+2026-10,V180,Marketing,Moderate,0,1,0,0
+2026-11,V180,Marketing,Moderate,0,1,0,0
+2026-12,V180,Marketing,Moderate,0,0,0,0
+2026-01,V181,Cloud Hosting,High,0,1,0,0
+2026-02,V181,Cloud Hosting,High,0,0,0,0
+2026-03,V181,Cloud Hosting,High,0,0,0,0
+2026-04,V181,Cloud Hosting,High,0,0,0,0
+2026-05,V181,Cloud Hosting,High,0,0,0,0
+2026-06,V181,Cloud Hosting,High,0,0,0,0
+2026-07,V181,Cloud Hosting,High,0,0,0,0
+2026-08,V181,Cloud Hosting,High,0,0,0,0
+2026-09,V181,Cloud Hosting,High,0,0,0,0
+2026-10,V181,Cloud Hosting,High,0,0,0,0
+2026-11,V181,Cloud Hosting,High,0,0,0,0
+2026-12,V181,Cloud Hosting,High,0,0,0,0
+2026-01,V182,Marketing,Moderate,0,0,1,0
+2026-02,V182,Marketing,Moderate,0,0,0,0
+2026-03,V182,Marketing,Moderate,0,1,0,0
+2026-04,V182,Marketing,Moderate,0,1,0,0
+2026-05,V182,Marketing,Moderate,0,1,0,0
+2026-06,V182,Marketing,Moderate,0,1,0,0
+2026-07,V182,Marketing,Moderate,0,1,0,0
+2026-08,V182,Marketing,Moderate,0,0,0,0
+2026-09,V182,Marketing,Moderate,0,0,0,0
+2026-10,V182,Marketing,Moderate,0,0,0,0
+2026-11,V182,Marketing,Moderate,1,0,0,0
+2026-12,V182,Marketing,Moderate,1,0,0,0
+2026-01,V183,Payments,Critical,0,0,0,0
+2026-02,V183,Payments,Critical,0,0,0,0
+2026-03,V183,Payments,Critical,0,0,0,0
+2026-04,V183,Payments,Critical,0,0,0,0
+2026-05,V183,Payments,Critical,0,0,0,0
+2026-06,V183,Payments,Critical,0,0,0,0
+2026-07,V183,Payments,Critical,0,0,0,0
+2026-08,V183,Payments,Critical,0,0,0,0
+2026-09,V183,Payments,Critical,0,0,0,0
+2026-10,V183,Payments,Critical,0,0,0,0
+2026-11,V183,Payments,Critical,0,0,0,0
+2026-12,V183,Payments,Critical,0,0,0,0
+2026-01,V184,IT Services,Moderate,0,0,0,0
+2026-02,V184,IT Services,Moderate,0,0,0,0
+2026-03,V184,IT Services,Moderate,0,0,0,0
+2026-04,V184,IT Services,Moderate,0,0,0,0
+2026-05,V184,IT Services,Moderate,0,0,0,0
+2026-06,V184,IT Services,Moderate,0,0,0,0
+2026-07,V184,IT Services,Moderate,0,0,0,0
+2026-08,V184,IT Services,Moderate,0,0,0,0
+2026-09,V184,IT Services,Moderate,0,0,0,0
+2026-10,V184,IT Services,Moderate,0,0,0,0
+2026-11,V184,IT Services,Moderate,0,0,0,0
+2026-12,V184,IT Services,Moderate,0,1,0,0
+2026-01,V185,Facilities,Moderate,0,0,0,0
+2026-02,V185,Facilities,Moderate,0,0,0,0
+2026-03,V185,Facilities,Moderate,0,0,0,0
+2026-04,V185,Facilities,Moderate,0,0,0,0
+2026-05,V185,Facilities,Moderate,0,1,0,0
+2026-06,V185,Facilities,Moderate,0,1,0,0
+2026-07,V185,Facilities,Moderate,0,1,0,0
+2026-08,V185,Facilities,Moderate,0,1,0,0
+2026-09,V185,Facilities,Moderate,1,0,0,0
+2026-10,V185,Facilities,Moderate,1,0,0,0
+2026-11,V185,Facilities,Moderate,1,0,0,0
+2026-12,V185,Facilities,Moderate,1,0,0,0
+2026-01,V186,Marketing,Critical,0,0,0,0
+2026-02,V186,Marketing,Critical,0,0,0,0
+2026-03,V186,Marketing,Critical,0,0,0,1
+2026-04,V186,Marketing,Critical,0,0,0,1
+2026-05,V186,Marketing,Critical,0,0,0,1
+2026-06,V186,Marketing,Critical,0,0,0,0
+2026-07,V186,Marketing,Critical,0,0,0,0
+2026-08,V186,Marketing,Critical,0,0,0,0
+2026-09,V186,Marketing,Critical,0,0,0,1
+2026-10,V186,Marketing,Critical,0,0,0,1
+2026-11,V186,Marketing,Critical,0,0,0,0
+2026-12,V186,Marketing,Critical,0,0,0,0
+2026-01,V187,Payments,High,0,0,0,0
+2026-02,V187,Payments,High,0,0,0,0
+2026-03,V187,Payments,High,0,0,0,0
+2026-04,V187,Payments,High,0,0,0,0
+2026-05,V187,Payments,High,0,0,0,0
+2026-06,V187,Payments,High,0,0,0,0
+2026-07,V187,Payments,High,0,0,0,0
+2026-08,V187,Payments,High,0,0,0,0
+2026-09,V187,Payments,High,0,0,0,0
+2026-10,V187,Payments,High,0,0,0,0
+2026-11,V187,Payments,High,0,0,0,0
+2026-12,V187,Payments,High,0,0,0,0
+2026-01,V188,Cloud Hosting,Moderate,0,0,0,0
+2026-02,V188,Cloud Hosting,Moderate,0,0,0,0
+2026-03,V188,Cloud Hosting,Moderate,0,0,0,0
+2026-04,V188,Cloud Hosting,Moderate,0,0,0,0
+2026-05,V188,Cloud Hosting,Moderate,0,0,0,0
+2026-06,V188,Cloud Hosting,Moderate,0,0,0,0
+2026-07,V188,Cloud Hosting,Moderate,0,0,0,0
+2026-08,V188,Cloud Hosting,Moderate,0,0,0,0
+2026-09,V188,Cloud Hosting,Moderate,0,0,0,0
+2026-10,V188,Cloud Hosting,Moderate,1,1,0,0
+2026-11,V188,Cloud Hosting,Moderate,0,1,0,0
+2026-12,V188,Cloud Hosting,Moderate,0,0,0,0
+2026-01,V189,IT Services,Moderate,0,0,0,0
+2026-02,V189,IT Services,Moderate,0,0,0,0
+2026-03,V189,IT Services,Moderate,0,0,0,0
+2026-04,V189,IT Services,Moderate,0,0,0,0
+2026-05,V189,IT Services,Moderate,0,0,0,0
+2026-06,V189,IT Services,Moderate,0,0,0,0
+2026-07,V189,IT Services,Moderate,0,0,0,0
+2026-08,V189,IT Services,Moderate,0,0,0,0
+2026-09,V189,IT Services,Moderate,0,0,0,0
+2026-10,V189,IT Services,Moderate,0,0,0,0
+2026-11,V189,IT Services,Moderate,0,0,0,0
+2026-12,V189,IT Services,Moderate,0,0,0,0
+2026-01,V190,Facilities,Moderate,0,0,0,0
+2026-02,V190,Facilities,Moderate,0,0,0,0
+2026-03,V190,Facilities,Moderate,1,0,0,0
+2026-04,V190,Facilities,Moderate,1,0,0,0
+2026-05,V190,Facilities,Moderate,1,0,0,0
+2026-06,V190,Facilities,Moderate,1,0,0,0
+2026-07,V190,Facilities,Moderate,0,0,1,0
+2026-08,V190,Facilities,Moderate,0,0,0,0
+2026-09,V190,Facilities,Moderate,0,1,0,0
+2026-10,V190,Facilities,Moderate,0,0,0,0
+2026-11,V190,Facilities,Moderate,0,0,0,1
+2026-12,V190,Facilities,Moderate,0,0,0,1
+2026-01,V191,IT Services,High,0,0,0,0
+2026-02,V191,IT Services,High,0,0,0,0
+2026-03,V191,IT Services,High,0,0,0,0
+2026-04,V191,IT Services,High,0,0,0,0
+2026-05,V191,IT Services,High,0,0,0,0
+2026-06,V191,IT Services,High,0,0,0,0
+2026-07,V191,IT Services,High,0,0,0,0
+2026-08,V191,IT Services,High,0,0,0,0
+2026-09,V191,IT Services,High,0,0,1,0
+2026-10,V191,IT Services,High,0,0,0,0
+2026-11,V191,IT Services,High,0,0,0,0
+2026-12,V191,IT Services,High,0,0,0,0
+2026-01,V192,Payments,High,0,0,0,0
+2026-02,V192,Payments,High,0,0,0,0
+2026-03,V192,Payments,High,0,0,0,0
+2026-04,V192,Payments,High,0,0,0,0
+2026-05,V192,Payments,High,0,1,0,0
+2026-06,V192,Payments,High,0,0,0,0
+2026-07,V192,Payments,High,0,0,0,0
+2026-08,V192,Payments,High,0,0,0,0
+2026-09,V192,Payments,High,0,0,0,0
+2026-10,V192,Payments,High,0,0,0,0
+2026-11,V192,Payments,High,0,0,0,0
+2026-12,V192,Payments,High,0,0,0,0
+2026-01,V193,IT Services,High,0,0,0,0
+2026-02,V193,IT Services,High,0,0,0,0
+2026-03,V193,IT Services,High,0,0,0,0
+2026-04,V193,IT Services,High,0,0,0,0
+2026-05,V193,IT Services,High,0,0,0,0
+2026-06,V193,IT Services,High,0,0,0,0
+2026-07,V193,IT Services,High,0,0,0,0
+2026-08,V193,IT Services,High,0,0,0,0
+2026-09,V193,IT Services,High,0,0,0,0
+2026-10,V193,IT Services,High,0,0,0,0
+2026-11,V193,IT Services,High,0,0,0,0
+2026-12,V193,IT Services,High,0,0,0,0
+2026-01,V194,Payments,Moderate,0,0,0,0
+2026-02,V194,Payments,Moderate,0,0,0,0
+2026-03,V194,Payments,Moderate,0,0,0,0
+2026-04,V194,Payments,Moderate,0,0,0,0
+2026-05,V194,Payments,Moderate,0,0,0,0
+2026-06,V194,Payments,Moderate,0,0,0,0
+2026-07,V194,Payments,Moderate,0,0,0,0
+2026-08,V194,Payments,Moderate,0,0,0,0
+2026-09,V194,Payments,Moderate,0,0,0,0
+2026-10,V194,Payments,Moderate,0,0,0,0
+2026-11,V194,Payments,Moderate,0,0,0,0
+2026-12,V194,Payments,Moderate,0,0,0,0
+2026-01,V195,IT Services,Moderate,0,0,0,0
+2026-02,V195,IT Services,Moderate,0,0,0,0
+2026-03,V195,IT Services,Moderate,0,0,0,0
+2026-04,V195,IT Services,Moderate,0,0,0,0
+2026-05,V195,IT Services,Moderate,0,0,0,0
+2026-06,V195,IT Services,Moderate,0,0,0,0
+2026-07,V195,IT Services,Moderate,0,0,0,0
+2026-08,V195,IT Services,Moderate,0,0,0,0
+2026-09,V195,IT Services,Moderate,0,0,0,0
+2026-10,V195,IT Services,Moderate,0,0,0,0
+2026-11,V195,IT Services,Moderate,0,0,0,0
+2026-12,V195,IT Services,Moderate,0,0,0,0
+2026-01,V196,Payroll,High,1,0,0,0
+2026-02,V196,Payroll,High,0,0,0,0
+2026-03,V196,Payroll,High,0,0,0,0
+2026-04,V196,Payroll,High,0,0,0,0
+2026-05,V196,Payroll,High,0,0,0,0
+2026-06,V196,Payroll,High,0,0,0,0
+2026-07,V196,Payroll,High,0,0,1,0
+2026-08,V196,Payroll,High,0,0,0,0
+2026-09,V196,Payroll,High,0,0,0,0
+2026-10,V196,Payroll,High,0,0,0,0
+2026-11,V196,Payroll,High,0,0,0,1
+2026-12,V196,Payroll,High,0,0,0,1
+2026-01,V197,Facilities,Critical,1,0,0,0
+2026-02,V197,Facilities,Critical,1,0,0,0
+2026-03,V197,Facilities,Critical,1,0,0,0
+2026-04,V197,Facilities,Critical,1,0,0,0
+2026-05,V197,Facilities,Critical,1,0,0,0
+2026-06,V197,Facilities,Critical,0,0,0,0
+2026-07,V197,Facilities,Critical,0,0,0,0
+2026-08,V197,Facilities,Critical,0,0,0,0
+2026-09,V197,Facilities,Critical,0,0,0,1
+2026-10,V197,Facilities,Critical,0,0,0,1
+2026-11,V197,Facilities,Critical,0,0,0,1
+2026-12,V197,Facilities,Critical,0,0,0,1
+2026-01,V198,IT Services,Low,0,0,0,0
+2026-02,V198,IT Services,Low,0,0,0,0
+2026-03,V198,IT Services,Low,0,0,0,0
+2026-04,V198,IT Services,Low,0,0,0,0
+2026-05,V198,IT Services,Low,0,0,0,0
+2026-06,V198,IT Services,Low,0,0,0,0
+2026-07,V198,IT Services,Low,0,0,0,0
+2026-08,V198,IT Services,Low,0,0,0,0
+2026-09,V198,IT Services,Low,0,0,0,0
+2026-10,V198,IT Services,Low,0,0,0,0
+2026-11,V198,IT Services,Low,0,0,0,0
+2026-12,V198,IT Services,Low,0,0,0,0
+2026-01,V199,Marketing,High,0,0,0,0
+2026-02,V199,Marketing,High,0,0,0,0
+2026-03,V199,Marketing,High,0,0,0,0
+2026-04,V199,Marketing,High,0,0,0,0
+2026-05,V199,Marketing,High,0,0,0,0
+2026-06,V199,Marketing,High,0,0,0,0
+2026-07,V199,Marketing,High,0,0,0,1
+2026-08,V199,Marketing,High,0,0,0,1
+2026-09,V199,Marketing,High,0,0,0,1
+2026-10,V199,Marketing,High,0,0,0,1
+2026-11,V199,Marketing,High,0,0,1,1
+2026-12,V199,Marketing,High,0,0,0,1
+2026-01,V200,Cloud Hosting,High,0,0,0,0
+2026-02,V200,Cloud Hosting,High,0,0,0,0
+2026-03,V200,Cloud Hosting,High,0,0,0,0
+2026-04,V200,Cloud Hosting,High,0,0,0,1
+2026-05,V200,Cloud Hosting,High,0,0,0,0
+2026-06,V200,Cloud Hosting,High,0,0,0,0
+2026-07,V200,Cloud Hosting,High,0,0,0,0
+2026-08,V200,Cloud Hosting,High,0,0,0,0
+2026-09,V200,Cloud Hosting,High,0,0,0,0
+2026-10,V200,Cloud Hosting,High,0,0,0,0
+2026-11,V200,Cloud Hosting,High,0,0,0,0
+2026-12,V200,Cloud Hosting,High,0,0,0,0

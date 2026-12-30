@@ -1,22 +1,19 @@
-# Vendor Risk Tiering Model
+# Vendor Monitoring and KRI Dashboard
 
-Ranks 200 vendors by inherent and residual risk so that reviews go to the riskiest first.
-**All data is synthetic and randomly generated. It reflects no real company or vendor.**
+Tracks four key risk indicators (KRIs) across 200 vendors for 12 months and flags months that cross an escalation threshold.
+**All data is synthetic. Thresholds are illustrative.**
 
-## Method
-- **Inherent risk (20-100):** data sensitivity 30%, business criticality 30%, system access 25%, regulatory exposure 15%
-- **Residual risk:** inherent x (1 - 0.6 x control score / 100), plus 5 points per incident in the past 12 months, capped at 100
-- **Tiers:** Critical 55+, High 42+, Moderate 28+, Low below 28
+Vendor tiers come from the companion vendor risk tiering model.
 
-## Findings
-- 80 of 200 vendors (40%) are High (57) or Critical (23) after controls
-- 46 vendors combine high inherent risk (55+) with weak controls (below 50): review these first
-- Payments has the highest average residual risk (42.1), but category averages are close (38.2-42.1)
+## Results
+| KRI (% of vendors) | Jan | Dec | Threshold | Months escalated |
+|---|---|---|---|---|
+| Overdue assessments | 7.0% | 5.0% | 5% | 5 |
+| Expired SOC 2 reports | 2.5% | 5.0% | 4% | 10 |
+| SLA breaches | 5.5% | 6.0% | 5% | 5 |
+| Vendors with open findings | 2.0% | 10.0% | 8% | 5 |
 
 ## Run it
-    python score.py
+    python monitor.py
 
-Requires Python 3 only. Output is saved to `data/vendor_scores.csv`; queries are in `sql/analysis.sql`.
-
-## Limitations
-Weights and thresholds are illustrative judgment calls, and random data shows the method, not real trends.
+Requires Python 3 only. Outputs `data/kri_summary.csv` (trends) and `data/vendor_monthly.csv` (vendor detail).

@@ -1,0 +1,49 @@
+month,kri,percent,threshold,status
+2026-01,Overdue assessments,7.0,5,ESCALATE
+2026-02,Overdue assessments,5.5,5,ESCALATE
+2026-03,Overdue assessments,6.5,5,ESCALATE
+2026-04,Overdue assessments,4.5,5,OK
+2026-05,Overdue assessments,5.0,5,OK
+2026-06,Overdue assessments,6.0,5,ESCALATE
+2026-07,Overdue assessments,4.5,5,OK
+2026-08,Overdue assessments,4.5,5,OK
+2026-09,Overdue assessments,4.5,5,OK
+2026-10,Overdue assessments,4.5,5,OK
+2026-11,Overdue assessments,6.5,5,ESCALATE
+2026-12,Overdue assessments,5.0,5,OK
+2026-01,Expired SOC 2 reports,2.5,4,OK
+2026-02,Expired SOC 2 reports,5.5,4,ESCALATE
+2026-03,Expired SOC 2 reports,5.0,4,ESCALATE
+2026-04,Expired SOC 2 reports,4.0,4,OK
+2026-05,Expired SOC 2 reports,5.5,4,ESCALATE
+2026-06,Expired SOC 2 reports,5.0,4,ESCALATE
+2026-07,Expired SOC 2 reports,7.0,4,ESCALATE
+2026-08,Expired SOC 2 reports,8.0,4,ESCALATE
+2026-09,Expired SOC 2 reports,5.5,4,ESCALATE
+2026-10,Expired SOC 2 reports,6.5,4,ESCALATE
+2026-11,Expired SOC 2 reports,7.5,4,ESCALATE
+2026-12,Expired SOC 2 reports,5.0,4,ESCALATE
+2026-01,SLA breaches,5.5,5,ESCALATE
+2026-02,SLA breaches,4.0,5,OK
+2026-03,SLA breaches,2.0,5,OK
+2026-04,SLA breaches,5.5,5,ESCALATE
+2026-05,SLA breaches,4.0,5,OK
+2026-06,SLA breaches,4.0,5,OK
+2026-07,SLA breaches,5.0,5,OK
+2026-08,SLA breaches,2.5,5,OK
+2026-09,SLA breaches,5.5,5,ESCALATE
+2026-10,SLA breaches,4.5,5,OK
+2026-11,SLA breaches,6.0,5,ESCALATE
+2026-12,SLA breaches,6.0,5,ESCALATE
+2026-01,Vendors with open findings,2.0,8,OK
+2026-02,Vendors with open findings,3.5,8,OK
+2026-03,Vendors with open findings,4.5,8,OK
+2026-04,Vendors with open findings,6.5,8,OK
+2026-05,Vendors with open findings,5.5,8,OK
+2026-06,Vendors with open findings,8.0,8,OK
+2026-07,Vendors with open findings,8.0,8,OK
+2026-08,Vendors with open findings,9.5,8,ESCALATE
+2026-09,Vendors with open findings,12.0,8,ESCALATE
+2026-10,Vendors with open findings,11.5,8,ESCALATE
+2026-11,Vendors with open findings,11.0,8,ESCALATE
+2026-12,Vendors with open findings,10.0,8,ESCALATE
