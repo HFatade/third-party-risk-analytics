@@ -1,0 +1,201 @@
+vendor_id,category,data_sensitivity,business_criticality,system_access,regulatory_exposure,control_score,incidents_12m,inherent_score,residual_score,inherent_tier,residual_tier
+V001,Facilities,1,1,3,2,58,0,33.0,21.5,Moderate,Low
+V002,Cloud Hosting,5,1,5,4,34,0,73.0,58.1,Critical,Critical
+V003,Payroll,2,5,5,1,55,0,70.0,46.9,Critical,High
+V004,Facilities,5,4,2,4,65,1,76.0,51.4,Critical,High
+V005,Cloud Hosting,2,4,3,3,49,0,60.0,42.4,Critical,High
+V006,Payments,1,1,4,1,75,1,35.0,24.2,Moderate,Low
+V007,IT Services,3,1,4,5,45,2,59.0,53.1,Critical,High
+V008,Marketing,1,5,3,5,76,0,66.0,35.9,Critical,Moderate
+V009,Facilities,1,1,2,3,40,1,31.0,28.6,Moderate,Moderate
+V010,Cloud Hosting,4,3,4,3,50,0,71.0,49.7,Critical,High
+V011,Payroll,3,1,5,2,61,0,55.0,34.9,Critical,Moderate
+V012,Marketing,3,5,2,3,37,0,67.0,52.1,Critical,High
+V013,Cloud Hosting,3,4,3,1,57,1,60.0,44.5,Critical,High
+V014,IT Services,3,2,4,4,88,0,62.0,29.3,Critical,Moderate
+V015,Payroll,2,5,5,3,84,1,76.0,42.7,Critical,High
+V016,Marketing,3,2,2,5,93,0,55.0,24.3,Critical,Low
+V017,Cloud Hosting,1,2,2,4,38,0,40.0,30.9,Moderate,Moderate
+V018,IT Services,4,5,3,5,31,0,84.0,68.4,Critical,Critical
+V019,Cloud Hosting,5,3,3,1,67,0,66.0,39.5,Critical,Moderate
+V020,Marketing,1,3,5,2,94,1,55.0,29.0,Critical,Moderate
+V021,Facilities,3,5,5,2,49,0,79.0,55.8,Critical,Critical
+V022,Payroll,5,5,1,5,71,0,80.0,45.9,Critical,High
+V023,Cloud Hosting,3,3,2,1,60,1,49.0,36.4,High,Moderate
+V024,Cloud Hosting,1,4,1,5,46,0,50.0,36.2,High,Moderate
+V025,Marketing,5,2,3,5,84,2,72.0,45.7,Critical,High
+V026,IT Services,2,3,4,3,86,1,59.0,33.6,Critical,Moderate
+V027,Marketing,1,2,2,1,73,0,31.0,17.4,Moderate,Low
+V028,IT Services,2,5,2,1,39,0,55.0,42.1,Critical,High
+V029,Cloud Hosting,2,1,1,3,39,0,32.0,24.5,Moderate,Low
+V030,Payments,4,2,5,2,90,0,67.0,30.8,Critical,Moderate
+V031,Marketing,4,2,1,1,85,0,44.0,21.6,High,Low
+V032,Marketing,4,1,1,1,81,0,38.0,19.5,Moderate,Low
+V033,Cloud Hosting,2,2,2,5,87,0,49.0,23.4,High,Low
+V034,Payroll,3,4,2,1,86,1,55.0,31.6,Critical,Moderate
+V035,IT Services,1,1,5,1,41,2,40.0,40.2,Moderate,Moderate
+V036,Payroll,2,4,4,4,57,1,68.0,49.7,Critical,High
+V037,Cloud Hosting,2,4,1,4,63,2,53.0,43.0,High,High
+V038,Marketing,3,4,5,4,49,0,79.0,55.8,Critical,Critical
+V039,Payroll,1,5,5,1,70,0,64.0,37.1,Critical,Moderate
+V040,IT Services,4,5,5,2,37,2,85.0,76.1,Critical,Critical
+V041,Cloud Hosting,2,1,5,1,60,0,46.0,29.4,High,Moderate
+V042,IT Services,2,5,5,1,40,0,70.0,53.2,Critical,High
+V043,IT Services,5,5,3,3,56,0,84.0,55.8,Critical,Critical
+V044,Payments,2,3,4,2,68,0,56.0,33.2,Critical,Moderate
+V045,Cloud Hosting,1,4,5,5,42,0,70.0,52.4,Critical,High
+V046,Payroll,5,3,2,3,38,1,67.0,56.7,Critical,Critical
+V047,Payments,3,2,4,5,68,0,65.0,38.5,Critical,Moderate
+V048,Facilities,5,1,5,3,43,2,70.0,61.9,Critical,Critical
+V049,Payroll,3,1,1,5,49,0,44.0,31.1,High,Moderate
+V050,IT Services,2,3,2,3,94,0,49.0,21.4,High,Low
+V051,Cloud Hosting,1,4,3,1,30,0,48.0,39.4,High,Moderate
+V052,Payroll,3,2,4,5,84,0,65.0,32.2,Critical,Moderate
+V053,Cloud Hosting,1,2,5,1,77,0,46.0,24.7,High,Low
+V054,Payroll,4,2,1,3,76,1,50.0,32.2,High,Moderate
+V055,Cloud Hosting,3,2,2,1,75,1,43.0,28.7,High,Moderate
+V056,Marketing,5,2,2,2,52,1,58.0,44.9,Critical,High
+V057,Cloud Hosting,2,3,4,2,64,0,56.0,34.5,Critical,Moderate
+V058,Facilities,1,4,1,4,58,0,47.0,30.6,High,Moderate
+V059,Marketing,3,3,2,2,33,0,52.0,41.7,High,Moderate
+V060,Marketing,3,3,1,3,74,0,50.0,27.8,High,Low
+V061,Marketing,5,3,1,1,63,0,56.0,34.8,Critical,Moderate
+V062,Payments,1,1,5,4,74,0,49.0,27.2,High,Low
+V063,Payments,4,5,5,1,79,1,82.0,48.1,Critical,High
+V064,Payroll,3,1,4,1,55,0,47.0,31.5,High,Moderate
+V065,Cloud Hosting,3,5,3,1,68,0,66.0,39.1,Critical,Moderate
+V066,Facilities,4,3,4,3,46,0,71.0,51.4,Critical,High
+V067,Facilities,4,2,5,5,68,0,76.0,45.0,Critical,High
+V068,Cloud Hosting,3,3,2,4,71,0,58.0,33.3,Critical,Moderate
+V069,Marketing,2,5,4,2,40,0,68.0,51.7,Critical,High
+V070,Facilities,5,3,1,2,69,0,59.0,34.6,Critical,Moderate
+V071,Payroll,2,1,1,2,90,0,29.0,13.3,Moderate,Low
+V072,Cloud Hosting,4,4,5,2,79,0,79.0,41.6,Critical,Moderate
+V073,Payroll,2,1,1,4,58,0,35.0,22.8,Moderate,Low
+V074,Facilities,5,4,1,5,61,1,74.0,51.9,Critical,High
+V075,Cloud Hosting,4,2,4,5,70,2,71.0,51.2,Critical,High
+V076,Marketing,5,5,4,5,87,1,95.0,50.4,Critical,High
+V077,Facilities,4,4,3,2,65,1,69.0,47.1,Critical,High
+V078,IT Services,4,2,3,4,39,0,63.0,48.3,Critical,High
+V079,Payroll,3,3,3,5,40,0,66.0,50.2,Critical,High
+V080,Payroll,4,2,2,1,83,0,49.0,24.6,High,Low
+V081,IT Services,4,4,1,2,83,0,59.0,29.6,Critical,Moderate
+V082,IT Services,1,5,4,4,30,2,68.0,65.8,Critical,Critical
+V083,Payments,4,4,5,5,58,0,88.0,57.4,Critical,Critical
+V084,Payments,4,4,1,4,73,0,65.0,36.5,Critical,Moderate
+V085,Marketing,2,4,2,5,33,1,61.0,53.9,Critical,High
+V086,IT Services,5,1,1,4,47,1,53.0,43.1,High,High
+V087,Payroll,1,3,4,3,57,0,53.0,34.9,High,Moderate
+V088,Payments,4,3,4,3,40,0,71.0,54.0,Critical,High
+V089,Facilities,5,1,3,2,38,1,57.0,49.0,Critical,High
+V090,Facilities,1,1,2,2,32,0,28.0,22.6,Moderate,Low
+V091,Payroll,2,4,1,5,57,0,56.0,36.8,Critical,Moderate
+V092,Payments,3,2,5,5,44,1,70.0,56.5,Critical,Critical
+V093,Payroll,3,1,5,1,69,0,52.0,30.5,High,Moderate
+V094,Marketing,4,2,1,5,61,0,56.0,35.5,Critical,Moderate
+V095,Payments,5,1,5,1,74,0,64.0,35.6,Critical,Moderate
+V096,Facilities,3,1,5,3,31,1,58.0,52.2,Critical,High
+V097,Marketing,1,4,3,4,49,0,57.0,40.2,Critical,Moderate
+V098,Facilities,5,3,5,5,91,0,88.0,40.0,Critical,Moderate
+V099,Facilities,5,3,3,2,41,0,69.0,52.0,Critical,High
+V100,Marketing,2,4,5,5,78,0,76.0,40.4,Critical,Moderate
+V101,Marketing,3,2,4,2,75,1,56.0,35.8,Critical,Moderate
+V102,Payments,3,5,3,5,31,0,78.0,63.5,Critical,Critical
+V103,Payroll,1,2,4,4,60,0,50.0,32.0,High,Moderate
+V104,Facilities,4,4,1,1,67,0,56.0,33.5,Critical,Moderate
+V105,Facilities,2,3,5,3,90,0,64.0,29.4,Critical,Moderate
+V106,Payments,4,5,3,3,88,0,78.0,36.8,Critical,Moderate
+V107,Payments,2,1,2,3,45,0,37.0,27.0,Moderate,Low
+V108,Facilities,2,2,2,4,65,0,46.0,28.1,High,Moderate
+V109,IT Services,5,3,1,2,67,0,59.0,35.3,Critical,Moderate
+V110,Payroll,3,1,5,2,65,0,55.0,33.5,Critical,Moderate
+V111,Cloud Hosting,5,3,2,4,43,1,70.0,56.9,Critical,Critical
+V112,IT Services,3,4,4,4,73,0,74.0,41.6,Critical,Moderate
+V113,Cloud Hosting,3,4,1,1,81,0,50.0,25.7,High,Low
+V114,IT Services,1,2,2,5,68,0,43.0,25.5,High,Low
+V115,Payroll,1,5,4,5,58,1,71.0,51.3,Critical,High
+V116,Marketing,4,4,3,5,84,0,78.0,38.7,Critical,Moderate
+V117,IT Services,1,5,1,2,57,0,47.0,30.9,High,Moderate
+V118,Cloud Hosting,2,2,2,5,39,0,49.0,37.5,High,Moderate
+V119,Marketing,4,5,4,3,34,0,83.0,66.1,Critical,Critical
+V120,Facilities,3,4,1,2,63,1,53.0,38.0,High,Moderate
+V121,Facilities,5,2,4,1,58,0,65.0,42.4,Critical,High
+V122,Payments,2,1,1,2,69,0,29.0,17.0,Moderate,Low
+V123,IT Services,3,4,1,4,68,0,59.0,34.9,Critical,Moderate
+V124,Payments,5,5,4,4,40,0,92.0,69.9,Critical,Critical
+V125,Marketing,3,5,3,1,41,0,66.0,49.8,Critical,High
+V126,Facilities,5,5,1,3,35,1,74.0,63.5,Critical,Critical
+V127,Payroll,4,5,4,3,53,3,83.0,71.6,Critical,Critical
+V128,Marketing,4,1,4,3,82,0,59.0,30.0,Critical,Moderate
+V129,Facilities,1,2,3,4,93,0,45.0,19.9,High,Low
+V130,Marketing,5,1,4,1,70,0,59.0,34.2,Critical,Moderate
+V131,Cloud Hosting,4,5,1,5,89,0,74.0,34.5,Critical,Moderate
+V132,Payroll,5,3,5,4,86,1,85.0,46.1,Critical,High
+V133,Payroll,3,5,2,3,86,1,67.0,37.4,Critical,Moderate
+V134,Marketing,1,1,5,2,50,0,43.0,30.1,High,Moderate
+V135,Cloud Hosting,5,4,1,2,44,0,65.0,47.8,Critical,High
+V136,Cloud Hosting,2,4,3,5,64,0,66.0,40.7,Critical,Moderate
+V137,Marketing,4,2,4,5,48,0,71.0,50.6,Critical,High
+V138,IT Services,5,2,1,3,83,0,56.0,28.1,Critical,Moderate
+V139,IT Services,3,1,3,3,92,1,48.0,26.5,High,Low
+V140,Marketing,5,4,3,3,78,0,78.0,41.5,Critical,Moderate
+V141,Payments,2,2,5,4,59,1,61.0,44.4,Critical,High
+V142,Marketing,1,3,4,4,79,3,56.0,44.5,Critical,High
+V143,Facilities,2,4,1,2,94,2,47.0,30.5,High,Moderate
+V144,Payments,1,4,1,5,88,0,50.0,23.6,High,Low
+V145,Payroll,4,2,1,4,63,0,53.0,33.0,High,Moderate
+V146,Facilities,4,1,3,5,78,2,60.0,41.9,Critical,Moderate
+V147,Facilities,4,5,1,5,38,0,74.0,57.1,Critical,Critical
+V148,Facilities,3,2,1,4,42,1,47.0,40.2,High,Moderate
+V149,Facilities,1,4,2,3,33,0,49.0,39.3,High,Moderate
+V150,Cloud Hosting,3,3,3,4,48,0,63.0,44.9,Critical,High
+V151,Marketing,5,2,2,2,40,0,58.0,44.1,Critical,High
+V152,Marketing,5,2,4,5,48,0,77.0,54.8,Critical,High
+V153,Facilities,3,4,3,1,89,1,60.0,33.0,Critical,Moderate
+V154,Facilities,5,2,1,4,74,3,59.0,47.8,Critical,High
+V155,Payments,4,3,4,3,55,3,71.0,62.6,Critical,Critical
+V156,Marketing,1,2,4,5,75,0,53.0,29.2,High,Moderate
+V157,Facilities,3,1,4,3,31,0,53.0,43.1,High,High
+V158,Facilities,1,5,4,3,59,0,65.0,42.0,Critical,High
+V159,Payments,2,2,5,3,47,0,58.0,41.6,Critical,Moderate
+V160,Facilities,1,3,4,1,76,0,47.0,25.6,High,Low
+V161,Cloud Hosting,3,3,4,2,55,0,62.0,41.5,Critical,Moderate
+V162,IT Services,3,5,5,3,51,0,82.0,56.9,Critical,Critical
+V163,Marketing,3,3,1,4,39,0,53.0,40.6,High,Moderate
+V164,Payroll,4,5,3,1,80,0,72.0,37.4,Critical,Moderate
+V165,IT Services,1,4,3,3,78,1,54.0,33.7,High,Moderate
+V166,Payments,1,2,4,1,71,1,41.0,28.5,Moderate,Moderate
+V167,Payroll,1,4,3,4,44,0,57.0,42.0,Critical,High
+V168,Cloud Hosting,3,4,1,1,60,1,50.0,37.0,High,Moderate
+V169,Payroll,4,4,3,5,83,0,78.0,39.2,Critical,Moderate
+V170,Facilities,2,4,1,4,82,2,53.0,36.9,High,Moderate
+V171,Payments,1,3,2,4,86,2,46.0,32.3,High,Moderate
+V172,Payments,1,3,5,3,37,0,58.0,45.1,Critical,High
+V173,Payroll,1,4,1,2,32,0,41.0,33.1,Moderate,Moderate
+V174,Payments,2,2,5,2,38,1,55.0,47.5,Critical,High
+V175,IT Services,2,5,2,2,72,1,58.0,37.9,Critical,Moderate
+V176,IT Services,1,3,2,2,62,1,40.0,30.1,Moderate,Moderate
+V177,Cloud Hosting,1,2,1,3,60,0,32.0,20.5,Moderate,Low
+V178,Cloud Hosting,2,3,1,2,83,0,41.0,20.6,Moderate,Low
+V179,Facilities,1,4,4,3,95,0,59.0,25.4,Critical,Low
+V180,Marketing,5,2,5,1,68,0,70.0,41.4,Critical,Moderate
+V181,Cloud Hosting,1,4,4,4,43,0,62.0,46.0,Critical,High
+V182,Marketing,1,1,3,5,48,0,42.0,29.9,High,Moderate
+V183,Payments,5,5,5,3,78,3,94.0,65.0,Critical,Critical
+V184,IT Services,3,4,5,5,85,0,82.0,40.2,Critical,Moderate
+V185,Facilities,1,5,2,4,87,1,58.0,32.7,Critical,Moderate
+V186,Marketing,3,4,4,4,42,0,74.0,55.4,Critical,Critical
+V187,Payments,3,3,2,4,38,0,58.0,44.8,Critical,High
+V188,Cloud Hosting,1,4,1,3,46,0,44.0,31.9,High,Moderate
+V189,IT Services,5,5,3,1,82,0,78.0,39.6,Critical,Moderate
+V190,Facilities,4,1,3,5,69,0,60.0,35.2,Critical,Moderate
+V191,IT Services,5,2,2,4,58,1,64.0,46.7,Critical,High
+V192,Payments,5,3,1,3,58,1,62.0,45.4,Critical,High
+V193,IT Services,5,5,5,1,64,0,88.0,54.2,Critical,High
+V194,Payments,3,3,3,1,53,1,54.0,41.8,High,Moderate
+V195,IT Services,4,1,2,1,41,0,43.0,32.4,High,Moderate
+V196,Payroll,4,4,4,3,50,0,77.0,53.9,Critical,High
+V197,Facilities,3,5,5,1,36,0,76.0,59.6,Critical,Critical
+V198,IT Services,1,1,3,4,84,0,39.0,19.3,Moderate,Low
+V199,Marketing,4,3,2,5,44,0,67.0,49.3,Critical,High
+V200,Cloud Hosting,3,5,4,5,69,0,83.0,48.6,Critical,High
